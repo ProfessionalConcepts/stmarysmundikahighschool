@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Contact Us | St. Mary's Mundika High School</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="custom-styles.css">
+    <script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-container": "#014421",
+                      "primary": "#002c13",
+                      "on-primary": "#ffffff",
+                      "surface": "#f9f9f9",
+                      "on-surface": "#1b1b1b"
+              },
+              "fontFamily": {
+                      "headline": ["Noto Serif"],
+                      "body": ["Inter"]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+<header class="bg-stone-50/80 backdrop-blur-xl dark:bg-stone-950/80 docked full-width top-0 sticky z-50">
+<div class="flex justify-between items-center w-full px-12 py-6 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-4">
+<img src="logo/logo.png" alt="St. Mary's Mundika Logo" class="h-14 w-auto">
+<span class="text-2xl font-bold font-serif text-emerald-900 dark:text-emerald-400">St. Mary's Mundika High School</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 transition-all duration-300 cursor-pointer transition-transform active:scale-95" href="index.html">Home</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 transition-all duration-300 cursor-pointer transition-transform active:scale-95" href="about.html">About Us</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 transition-all duration-300 cursor-pointer transition-transform active:scale-95" href="administration.html">Administration</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 transition-all duration-300 cursor-pointer transition-transform active:scale-95" href="academics.html">Academics</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 transition-all duration-300 cursor-pointer transition-transform active:scale-95" href="student_life.html">Student Life</a>
+<a class="text-emerald-900 dark:text-emerald-400 font-bold border-b-2 border-emerald-900 dark:border-emerald-400 pb-1 cursor-pointer transition-transform active:scale-95" href="contact.html">Contact</a>
+</nav>
+</div>
+</header>
+
+<main>
+    <!-- Contact Hero -->
+    <section class="py-24 bg-primary-container text-white text-center">
+        <h1 class="text-5xl md:text-7xl font-headline font-bold mb-6">Get in Touch</h1>
+        <p class="text-xl opacity-80 max-w-2xl mx-auto">We are here to answer any questions you may have about St. Mary's Mundika High School.</p>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="py-24 px-12 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-24">
+            <!-- Contact Form -->
+            <div class="bg-white p-12 rounded-xl shadow-xl">
+                <h2 class="text-3xl font-headline font-bold mb-8 text-primary">Send us a Message</h2>
+                <form action="#" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-bold mb-2 uppercase tracking-widest text-secondary">Full Name</label>
+                            <input type="text" class="w-full border-stone-200 rounded-lg p-3 focus:ring-primary focus:border-primary" placeholder="Your Name">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-2 uppercase tracking-widest text-secondary">Email Address</label>
+                            <input type="email" class="w-full border-stone-200 rounded-lg p-3 focus:ring-primary focus:border-primary" placeholder="your@email.com">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold mb-2 uppercase tracking-widest text-secondary">Subject</label>
+                        <select class="w-full border-stone-200 rounded-lg p-3 focus:ring-primary focus:border-primary">
+                            <option>General Inquiry</option>
+                            <option>Admissions</option>
+                            <option>Alumni</option>
+                            <option>Careers</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold mb-2 uppercase tracking-widest text-secondary">Message</label>
+                        <textarea rows="6" class="w-full border-stone-200 rounded-lg p-3 focus:ring-primary focus:border-primary" placeholder="How can we help you?"></textarea>
+                    </div>
+                    <button type="submit" class="bg-primary text-white px-10 py-4 font-bold rounded-lg hover:bg-emerald-800 transition-colors w-full md:w-auto">Send Message</button>
+                </form>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="space-y-12">
+                <div>
+                    <h2 class="text-3xl font-headline font-bold mb-8 text-primary">Contact Information</h2>
+                    <div class="space-y-8">
+                        <div class="flex items-start gap-6">
+                            <div class="bg-primary text-white w-12 h-12 flex items-center justify-center rounded-lg shrink-0">
+                                <span class="material-symbols-outlined">location_on</span>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-1">Our Location</h3>
+                                <p class="text-secondary">P.O. Box 22, Mundika, Busia County, Kenya</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-6">
+                            <div class="bg-primary text-white w-12 h-12 flex items-center justify-center rounded-lg shrink-0">
+                                <span class="material-symbols-outlined">call</span>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-1">Phone Number</h3>
+                                <p class="text-secondary">+254 (0) 701 949 082 / 0711 201 107</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-6">
+                            <div class="bg-primary text-white w-12 h-12 flex items-center justify-center rounded-lg shrink-0">
+                                <span class="material-symbols-outlined">alternate_email</span>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-1">Email</h3>
+                                <p class="text-secondary">mundikastmarysb5@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Office Hours -->
+                <div class="bg-stone-100 p-8 rounded-xl border border-stone-200">
+                    <h3 class="font-headline text-2xl font-bold mb-4">Office Hours</h3>
+                    <div class="space-y-2">
+                        <div class="flex justify-between">
+                            <span class="text-secondary">Monday - Friday</span>
+                            <span class="font-bold">8:00 AM - 5:00 PM</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-secondary">Saturday</span>
+                            <span class="font-bold">9:00 AM - 1:00 PM</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-secondary">Sunday</span>
+                            <span class="font-bold">Closed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section (Placeholder Image) -->
+    <section class="h-[500px] overflow-hidden">
+        <img src="images/photo3.jpg" alt="Campus Map" class="w-full h-full object-cover grayscale opacity-50">
+    </section>
+</main>
+
+<footer class="w-full border-t border-stone-200 dark:border-stone-800 bg-stone-100 dark:bg-stone-900 py-12">
+    <div class="max-w-7xl mx-auto px-12 text-center">
+        <img src="logo/logo.png" alt="Logo" class="h-12 w-auto mx-auto mb-6">
+        <p class="text-secondary mb-8">© 2024 St. Mary's Mundika High School. All Rights Reserved.</p>
+    </div>
+</footer>
+</body>
+</html>

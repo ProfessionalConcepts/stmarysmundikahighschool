@@ -1,0 +1,67 @@
+/* Custom Styles for St. Mary's Mundika High School */
+
+/* Parallax Effect */
+.parallax {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Sticky Storytelling Sections */
+.sticky-story-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.sticky-story-item {
+    position: sticky;
+    top: 100px;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.5s ease-out;
+}
+
+/* Card Expand Animation */
+.expandable-card {
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    overflow: hidden;
+    max-height: 400px;
+}
+
+.expandable-card.expanded {
+    max-height: 1000px;
+}
+
+.card-content-more {
+    opacity: 0;
+    max-height: 0;
+    transition: all 0.5s ease-in-out;
+}
+
+.expandable-card.expanded .card-content-more {
+    opacity: 1;
+    max-height: 500px;
+    margin-top: 1rem;
+}
+
+/* Logo styling */
+.logo-container img {
+    height: 50px;
+    width: auto;
+}
+
+/* Scroll reveal animations */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}

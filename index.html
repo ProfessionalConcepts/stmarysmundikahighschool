@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>St. Mary's Mundika High School</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="custom-styles.css">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-container": "#014421",
+                      "secondary-fixed": "#e2e2e2",
+                      "secondary-container": "#e2e2e2",
+                      "tertiary": "#47101b",
+                      "on-tertiary-fixed": "#3b0713",
+                      "on-secondary-container": "#646464",
+                      "error-container": "#ffdad6",
+                      "tertiary-container": "#632630",
+                      "tertiary-fixed-dim": "#ffb2ba",
+                      "on-error": "#ffffff",
+                      "surface-bright": "#f9f9f9",
+                      "outline-variant": "#c0c9be",
+                      "background": "#f9f9f9",
+                      "on-primary": "#ffffff",
+                      "surface-container-highest": "#e2e2e2",
+                      "on-tertiary-fixed-variant": "#73323c",
+                      "on-tertiary": "#ffffff",
+                      "primary": "#002c13",
+                      "on-surface-variant": "#404941",
+                      "on-secondary-fixed-variant": "#474747",
+                      "surface-variant": "#e2e2e2",
+                      "secondary-fixed-dim": "#c6c6c6",
+                      "on-background": "#1b1b1b",
+                      "error": "#ba1a1a",
+                      "outline": "#717970",
+                      "secondary": "#5e5e5e",
+                      "on-surface": "#1b1b1b",
+                      "surface-container-low": "#f3f3f3",
+                      "surface-container": "#eeeeee",
+                      "on-primary-fixed": "#00210d",
+                      "inverse-primary": "#97d5a5",
+                      "primary-fixed": "#b2f1bf",
+                      "surface": "#f9f9f9",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary-fixed-variant": "#14512d",
+                      "surface-tint": "#306a43",
+                      "on-tertiary-container": "#e18d97",
+                      "primary-fixed-dim": "#97d5a5",
+                      "on-secondary": "#ffffff",
+                      "tertiary-fixed": "#ffd9dc",
+                      "surface-container-high": "#e8e8e8",
+                      "surface-dim": "#dadada",
+                      "on-error-container": "#93000a",
+                      "inverse-on-surface": "#f1f1f1",
+                      "inverse-surface": "#303030",
+                      "on-secondary-fixed": "#1b1b1b",
+                      "on-primary-container": "#76b284"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "fontFamily": {
+                      "headline": ["Noto Serif"],
+                      "body": ["Inter"],
+                      "label": ["Inter"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .academic-gradient {
+            background: linear-gradient(135deg, #002c13 0%, #014421 100%);
+        }
+        .forest-bloom-shadow {
+            box-shadow: 0 20px 40px rgba(0, 44, 19, 0.06);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+<!-- TopAppBar -->
+<header class="bg-stone-50/80 backdrop-blur-xl dark:bg-stone-950/80 docked full-width top-0 sticky z-50">
+<div class="flex justify-between items-center w-full px-12 py-6 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-4">
+<img src="logo/logo.png" alt="St. Mary's Mundika Logo" class="h-14 w-auto">
+<span class="text-2xl font-bold font-serif text-emerald-900 dark:text-emerald-400">St. Mary's Mundika High School</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-emerald-900 dark:text-emerald-400 font-bold border-b-2 border-emerald-900 dark:border-emerald-400 pb-1 cursor-pointer transition-transform active:scale-95" href="index.html">Home</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer transition-transform active:scale-95" href="about.html">About Us</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer transition-transform active:scale-95" href="administration.html">Administration</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer transition-transform active:scale-95" href="academics.html">Academics</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer transition-transform active:scale-95" href="student_life.html">Student Life</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer transition-transform active:scale-95" href="contact.html">Contact</a>
+</nav>
+<div class="flex items-center gap-6">
+<span class="hidden lg:block font-serif tracking-tight text-emerald-900 dark:text-emerald-400 italic">Sacrifice to succeed</span>
+<span class="material-symbols-outlined text-stone-600 cursor-pointer" data-icon="search">search</span>
+</div>
+</div>
+<div class="bg-stone-100 dark:bg-stone-900 h-[1px]"></div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[870px] flex items-center overflow-hidden parallax" style="background-image: url('images/photo6.jpg'); background-attachment: fixed; background-size: cover; background-position: center;">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-primary/90 to-primary/40"></div>
+</div>
+<div class="container mx-auto px-12 relative z-10">
+<div class="max-w-3xl">
+<span class="inline-block px-4 py-1 mb-6 bg-primary-fixed text-on-primary-fixed text-xs font-bold tracking-widest uppercase">Extra County Boys Boarding School</span>
+<h1 class="font-headline text-6xl md:text-8xl text-white font-bold tracking-tight leading-tight mb-8">
+                        St. Mary's Mundika <span class="block italic font-normal">High School</span>
+</h1>
+<p class="text-white/80 text-xl font-body max-w-xl mb-10 leading-relaxed">
+                        Nurturing excellence through discipline and faith. A premier institution dedicated to forming future leaders since our inception.
+                    </p>
+<div class="flex gap-4">
+<button onclick="window.location.href='academics.html'" class="bg-primary-fixed text-on-primary-fixed px-8 py-4 font-bold tracking-tight forest-bloom-shadow hover:bg-white transition-colors duration-300">Explore Academics</button>
+<button class="border border-white/30 text-white px-8 py-4 font-bold tracking-tight hover:bg-white/10 backdrop-blur-sm transition-colors duration-300">School Portal</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Vision & Mission: Editorial Offset Layout -->
+<section class="py-32 bg-surface overflow-hidden reveal">
+<div class="container mx-auto px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+<div class="lg:col-span-5 relative">
+<div class="absolute -top-12 -left-12 w-64 h-64 bg-surface-container-high -z-10"></div>
+<img class="w-full h-[600px] object-cover forest-bloom-shadow relative z-10 grayscale hover:grayscale-0 transition-all duration-700" data-alt="diligent student studying in a modern academic library with tall bookshelves and soft directional lighting" src="images/photo.jpg"/>
+<div class="absolute -bottom-8 -right-8 w-48 h-48 academic-gradient -z-10"></div>
+</div>
+<div class="lg:col-span-7 space-y-20">
+<div class="space-y-6">
+<h2 class="font-headline text-4xl text-primary flex items-center gap-4">
+<span class="h-px w-12 bg-primary"></span> Our Vision
+                            </h2>
+<p class="font-headline text-5xl leading-tight text-on-surface">
+                                "To lead in <span class="italic text-primary-container">Educational Excellence</span>."
+                            </p>
+</div>
+<div class="space-y-6">
+<h2 class="font-headline text-4xl text-primary flex items-center gap-4">
+<span class="h-px w-12 bg-primary"></span> Our Mission
+                            </h2>
+<p class="text-xl text-on-surface-variant leading-relaxed font-body">
+                                To provide quality high school education and training through effective management and prudent resource utilization for the production of patriotic and globally competitive citizens.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Core Values: Bento Grid -->
+<section class="py-32 bg-surface-container-low">
+<div class="container mx-auto px-12">
+<div class="text-center mb-24">
+<span class="text-primary font-bold tracking-[0.2em] uppercase text-sm block mb-4">Foundation of Mundika</span>
+<h2 class="font-headline text-5xl text-on-surface font-bold">Our Core Values</h2>
+<div class="h-1.5 w-24 academic-gradient mx-auto mt-8"></div>
+<p class="mt-4 text-secondary italic text-sm">Click on the cards to learn more</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4 max-w-6xl mx-auto">
+<!-- Value Card 1 -->
+<div class="md:col-span-2 bg-surface-container-lowest p-12 forest-bloom-shadow group hover:bg-primary transition-all duration-500 expandable-card">
+<span class="material-symbols-outlined text-primary text-5xl mb-8 group-hover:text-primary-fixed" data-icon="auto_awesome">auto_awesome</span>
+<h3 class="font-headline text-3xl font-bold mb-4 group-hover:text-white">Sacrifice</h3>
+<p class="text-on-surface-variant group-hover:text-white/70">The willingness to give up personal gain for the collective success of our community.</p>
+<div class="card-content-more text-white/80 text-sm">
+    Our students learn that true leadership involves serving others and putting the needs of the institution and community above individual desires. This value is modeled by our dedicated staff every day.
+</div>
+</div>
+<!-- Value Card 2 -->
+<div class="bg-surface-container-lowest p-8 flex flex-col justify-between border-t-4 border-primary transition-all duration-300 hover:scale-[1.02] expandable-card">
+<h3 class="font-headline text-2xl font-bold mb-4">Hard work</h3>
+<span class="material-symbols-outlined text-primary/20 text-6xl self-end" data-icon="fitness_center">fitness_center</span>
+<div class="card-content-more text-on-surface-variant text-sm">
+    "Sacrifice to Succeed" is not just a motto; it's a way of life. We believe in the dignity of labor and that consistent effort is the only true path to mastery and excellence.
+</div>
+</div>
+<!-- Value Card 3 -->
+<div class="bg-primary p-8 flex flex-col justify-between text-white expandable-card">
+<span class="material-symbols-outlined text-primary-fixed text-4xl" data-icon="church" data-weight="fill" style="font-variation-settings: 'FILL' 1;">church</span>
+<h3 class="font-headline text-2xl font-bold mt-12">God-Fearing</h3>
+<div class="card-content-more text-white/80 text-sm">
+    Spiritual nourishment is central to our holistic approach. We foster an environment where faith provides the moral compass for our students' actions and decisions.
+</div>
+</div>
+<!-- Value Card 4 -->
+<div class="bg-surface-container-lowest p-8 border-l-4 border-primary expandable-card">
+<span class="material-symbols-outlined text-primary mb-4" data-icon="verified_user">verified_user</span>
+<h3 class="font-headline text-2xl font-bold mb-2 text-primary">Integrity</h3>
+<p class="text-sm text-on-surface-variant">Upholding the highest moral standards in all actions.</p>
+<div class="card-content-more text-on-surface-variant text-sm">
+    Honesty and transparency are expected from every member of the Mundika family. We build trust through consistent ethical behavior.
+</div>
+</div>
+<!-- Value Card 5 -->
+<div class="md:col-span-2 bg-surface-container-high p-12 flex items-center gap-8 group expandable-card">
+<div class="flex-1">
+<h3 class="font-headline text-3xl font-bold mb-4">Prudent Resource Utilization</h3>
+<p class="text-on-surface-variant">Wise stewardship of every talent and tool entrusted to us.</p>
+<div class="card-content-more text-on-surface-variant text-sm">
+    We teach our students to be responsible caretakers of their environment and resources, preparing them for leadership roles in a resource-conscious world.
+</div>
+</div>
+<span class="material-symbols-outlined text-primary/40 text-7xl hidden lg:block" data-icon="account_balance">account_balance</span>
+</div>
+<!-- Value Card 6 -->
+<div class="bg-surface-container-lowest p-8 hover:bg-stone-50 transition-colors expandable-card">
+<h3 class="font-headline text-2xl font-bold mb-4">Team Work</h3>
+<div class="flex -space-x-4">
+<div class="w-10 h-10 rounded-full border-2 border-white academic-gradient"></div>
+<div class="w-10 h-10 rounded-full border-2 border-white bg-primary-container"></div>
+<div class="w-10 h-10 rounded-full border-2 border-white bg-primary-fixed"></div>
+</div>
+<div class="card-content-more text-on-surface-variant text-sm">
+    Collaboration is at the heart of our successes. We encourage students to work together, leveraging diverse strengths to achieve common goals.
+</div>
+</div>
+<!-- Value Card 7 -->
+<div class="bg-surface-container-lowest p-8 expandable-card">
+<h3 class="font-headline text-2xl font-bold mb-4">Timeliness</h3>
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="schedule">schedule</span>
+<div class="card-content-more text-on-surface-variant text-sm">
+    Respect for time is respect for others. We instill a culture of punctuality that serves our students well beyond their years at Mundika.
+</div>
+</div>
+<!-- Value Card 8 -->
+<div class="md:col-span-4 academic-gradient p-12 text-white flex flex-col md:flex-row items-center justify-between gap-8 reveal">
+<div class="max-w-xl text-center md:text-left">
+<h3 class="font-headline text-4xl font-bold mb-4">Environmental Consciousness</h3>
+<p class="text-primary-fixed/80 text-lg">We are committed to preserving our natural landscape as part of our academic duty.</p>
+</div>
+<span class="material-symbols-outlined text-8xl text-primary-fixed/20" data-icon="park">park</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Leadership Section -->
+<section class="py-32 bg-surface reveal">
+<div class="container mx-auto px-12">
+<div class="flex flex-col lg:flex-row gap-24 items-start">
+<div class="lg:w-1/3 w-full">
+<div class="relative">
+<img class="w-full h-auto forest-bloom-shadow" data-alt="portrait of a distinguished African man in a dark suit, representing the principal, with a focused and professional expression" src="images/photo4.jpg"/>
+<div class="absolute -bottom-6 -left-6 bg-primary-container p-8 text-white max-w-[280px]">
+<h4 class="font-headline text-2xl font-bold">The Principal's Address</h4>
+<p class="text-sm opacity-70 mt-2">Leading Mundika to new heights</p>
+</div>
+</div>
+</div>
+<div class="lg:w-2/3 space-y-10">
+<span class="material-symbols-outlined text-primary text-6xl" data-icon="format_quote" data-weight="fill" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<p class="font-headline text-4xl leading-snug text-on-surface">
+                            "Education is not merely the transmission of knowledge, but the formation of character. At St. Mary's Mundika, we believe that <span class="italic text-primary underline underline-offset-8 decoration-1">excellence is a habit</span> born of discipline and tireless effort."
+                        </p>
+<div class="pt-10 border-t border-surface-container-high inline-block">
+<p class="font-bold text-xl text-primary uppercase tracking-widest">Office of the Principal</p>
+<p class="text-on-surface-variant font-serif italic mt-1">St. Mary's Mundika High School</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-stone-200 dark:border-stone-800 bg-stone-100 dark:bg-stone-900">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-12 py-16 max-w-screen-2xl mx-auto">
+<div class="space-y-6">
+<div class="flex items-center gap-3">
+    <img src="logo/logo.png" alt="Logo" class="h-10 w-auto">
+    <h2 class="font-serif font-black uppercase text-emerald-950 dark:text-emerald-200 text-xl">St. Mary's Mundika</h2>
+</div>
+<p class="font-serif text-sm tracking-wide text-stone-700 dark:text-stone-300 max-w-xs">
+                    Located in Busia County, Kenya. A center for academic and spiritual growth.
+                </p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-emerald-900 dark:text-emerald-400" data-icon="public">public</span>
+<span class="material-symbols-outlined text-emerald-900 dark:text-emerald-400" data-icon="school">school</span>
+<span class="material-symbols-outlined text-emerald-900 dark:text-emerald-400" data-icon="mail">mail</span>
+</div>
+</div>
+<div class="space-y-6">
+<h3 class="font-bold text-stone-900 dark:text-stone-100 uppercase tracking-widest text-xs">Quick Navigation</h3>
+<nav class="flex flex-col gap-3">
+<a class="font-serif text-sm tracking-wide text-stone-500 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 underline underline-offset-4 transition-colors duration-200" href="contact.html">Contact Us</a>
+<a class="font-serif text-sm tracking-wide text-stone-500 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 underline underline-offset-4 transition-colors duration-200" href="#">School Portal</a>
+<a class="font-serif text-sm tracking-wide text-stone-500 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 underline underline-offset-4 transition-colors duration-200" href="#">Staff Mail</a>
+<a class="font-serif text-sm tracking-wide text-stone-500 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 underline underline-offset-4 transition-colors duration-200" href="#">Privacy Policy</a>
+<a class="font-serif text-sm tracking-wide text-stone-500 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 underline underline-offset-4 transition-colors duration-200" href="#">Alumni Network</a>
+</nav>
+</div>
+<div class="space-y-6">
+<h3 class="font-bold text-stone-900 dark:text-stone-100 uppercase tracking-widest text-xs">Contact Details</h3>
+<div class="font-serif text-sm tracking-wide text-stone-700 dark:text-stone-300 space-y-4">
+<p class="flex items-center gap-3"><span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span> P.O. Box 22, Mundika, Busia</p>
+<p class="flex items-center gap-3"><span class="material-symbols-outlined text-sm" data-icon="call">call</span> +254 (0) 701 949 082</p>
+<p class="flex items-center gap-3"><span class="material-symbols-outlined text-sm" data-icon="alternate_email">alternate_email</span> mundikastmarysb5@gmail.com</p>
+</div>
+</div>
+</div>
+<div class="px-12 py-8 max-w-screen-2xl mx-auto border-t border-stone-200 dark:border-stone-800 flex flex-col md:flex-row justify-between items-center gap-4">
+<span class="font-serif text-sm tracking-wide text-stone-700 dark:text-stone-300 text-center md:text-left">© 2024 St. Mary's Mundika High School. All Rights Reserved.</span>
+<div class="flex gap-8">
+<span class="font-serif text-xs text-stone-400 uppercase tracking-widest">Designed for Excellence</span>
+</div>
+</div>
+</footer>
+<script>
+    // Expandable Cards
+    document.querySelectorAll('.expandable-card').forEach(card => {
+        card.addEventListener('click', () => {
+            card.classList.toggle('expanded');
+        });
+    });
+
+    // Reveal on scroll
+    function reveal() {
+        var reveals = document.querySelectorAll(".reveal");
+        for (var i = 0; i < reveals.length; i++) {
+            var windowHeight = window.innerHeight;
+            var elementTop = reveals[i].getBoundingClientRect().top;
+            var elementVisible = 150;
+            if (elementTop < windowHeight - elementVisible) {
+                reveals[i].classList.add("active");
+            } else {
+                reveals[i].classList.remove("active");
+            }
+        }
+    }
+    window.addEventListener("scroll", reveal);
+    reveal(); // Initial check
+</script>
+</body></html>

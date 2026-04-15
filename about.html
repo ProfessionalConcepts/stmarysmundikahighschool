@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us | St. Mary's Mundika High School</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#014421",
+                    "secondary-fixed": "#e2e2e2",
+                    "secondary-container": "#e2e2e2",
+                    "tertiary": "#47101b",
+                    "on-tertiary-fixed": "#3b0713",
+                    "on-secondary-container": "#646464",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#632630",
+                    "tertiary-fixed-dim": "#ffb2ba",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#f9f9f9",
+                    "outline-variant": "#c0c9be",
+                    "background": "#f9f9f9",
+                    "on-primary": "#ffffff",
+                    "surface-container-highest": "#e2e2e2",
+                    "on-tertiary-fixed-variant": "#73323c",
+                    "on-tertiary": "#ffffff",
+                    "primary": "#002c13",
+                    "on-surface-variant": "#404941",
+                    "on-secondary-fixed-variant": "#474747",
+                    "surface-variant": "#e2e2e2",
+                    "secondary-fixed-dim": "#c6c6c6",
+                    "on-background": "#1b1b1b",
+                    "error": "#ba1a1a",
+                    "outline": "#717970",
+                    "secondary": "#5e5e5e",
+                    "on-surface": "#1b1b1b",
+                    "surface-container-low": "#f3f3f3",
+                    "surface-container": "#eeeeee",
+                    "on-primary-fixed": "#00210d",
+                    "inverse-primary": "#97d5a5",
+                    "primary-fixed": "#b2f1bf",
+                    "surface": "#f9f9f9",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed-variant": "#14512d",
+                    "surface-tint": "#306a43",
+                    "on-tertiary-container": "#e18d97",
+                    "primary-fixed-dim": "#97d5a5",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed": "#ffd9dc",
+                    "surface-container-high": "#e8e8e8",
+                    "surface-dim": "#dadada",
+                    "on-error-container": "#93000a",
+                    "inverse-on-surface": "#f1f1f1",
+                    "inverse-surface": "#303030",
+                    "on-secondary-fixed": "#1b1b1b",
+                    "on-primary-container": "#76b284"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .academic-gradient {
+        background: linear-gradient(135deg, #002c13 0%, #014421 100%);
+      }
+      .forest-bloom-shadow {
+        box-shadow: 0 20px 40px rgba(0, 44, 19, 0.06);
+      }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopAppBar -->
+<header class="bg-stone-50/80 backdrop-blur-xl dark:bg-stone-950/80 docked full-width top-0 sticky z-50">
+<div class="flex justify-between items-center w-full px-12 py-6 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-4">
+<img src="logo/logo.png" alt="St. Mary's Mundika Logo" class="h-14 w-auto">
+<span class="text-2xl font-bold font-serif text-emerald-900 dark:text-emerald-400">St. Mary's Mundika High School</span>
+</div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer transition-transform active:scale-95" href="index.html">Home</a>
+<a class="text-emerald-900 dark:text-emerald-400 font-bold border-b-2 border-emerald-900 dark:border-emerald-400 pb-1 hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer transition-transform active:scale-95" href="about.html">About Us</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer transition-transform active:scale-95" href="administration.html">Administration</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer transition-transform active:scale-95" href="academics.html">Academics</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer transition-transform active:scale-95" href="student_life.html">Student Life</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer transition-transform active:scale-95" href="contact.html">Contact</a>
+</nav>
+<div class="flex items-center space-x-6">
+<span class="text-emerald-900 dark:text-emerald-400 font-serif italic text-sm">Sacrifice to succeed</span>
+<span class="material-symbols-outlined text-emerald-900 dark:text-emerald-400 cursor-pointer" data-icon="search">search</span>
+</div>
+</div>
+<div class="bg-stone-100 dark:bg-stone-900 h-[1px]"></div>
+</header>
+<main class="max-w-screen-2xl mx-auto px-12 py-20">
+<!-- Hero Section: Editorial Voice -->
+<section class="mb-32">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
+<div class="lg:col-span-7">
+<span class="label-md uppercase tracking-widest text-primary font-bold mb-6 block">Legacy of Excellence</span>
+<h1 class="font-headline text-7xl font-bold text-on-surface leading-tight tracking-tight mb-8">
+                        The Architectural <br/>Of Our <span class="italic text-primary">Heritage</span>
+</h1>
+<p class="text-xl leading-relaxed text-secondary max-w-2xl">
+                        Since our inception, St. Mary's Mundika has stood as a bastion of intellectual rigour and character development, forging a path through decades of educational evolution.
+                    </p>
+</div>
+<div class="lg:col-span-5 relative group">
+<div class="absolute -top-6 -left-6 w-full h-full bg-surface-container-high -z-10"></div>
+<img alt="School Monument" class="w-full aspect-[4/5] object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="Stately colonial-style brick school building entrance with large wooden doors and lush manicured green lawn in morning sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuOt8jftT2_WUTrIcBlzRm9XdzQny3wB1AQUlssRCDKaF0-yQr4GFnRly5gvlYtUml5t1wndj4tDOJvoO6ff6oxVR6OGUvYlomYVWAwZz68HhBjHEFfdOY8LUNC7rjipZaAd0GNHo8NIF7Om09_4md_-lwS0RR08Tzt2-I0XYFMfX_VQf8p1uARL-U9ofVdOWzOIRjoLUxla3g6ptDkWUpZrjcZDBJyPHB0VmqXvwxrF-Mk4dM4q05VxDpkyNuhAqHuN3f79vHgPM"/>
+</div>
+</div>
+</section>
+<!-- Foundation & History: Asymmetrical Layout -->
+<section class="mb-32 grid grid-cols-1 lg:grid-cols-2 gap-24 items-start">
+<div class="order-2 lg:order-1">
+<div class="bg-surface-container-low p-12 lg:mt-24">
+<h2 class="font-headline text-4xl font-bold mb-8">Foundation &amp; Genesis</h2>
+<div class="space-y-6 text-on-surface leading-relaxed">
+<p>
+                            Established in <span class="font-headline font-bold">1967</span>, St. Mary's Mundika High School emerged as a beacon of hope in the community. Founded initially as a mixed harambee school, it represented the collective aspiration of local parents and leaders to provide accessible, high-quality secondary education.
+                        </p>
+<p>
+                            The early years were defined by the spirit of 'Harambee'—pulling together—where the community's physical and financial contributions laid the literal foundations of what would become a premier institution of learning in the region.
+                        </p>
+</div>
+<div class="mt-12 flex items-center space-x-4 group cursor-pointer">
+<div class="h-[1px] w-12 bg-primary group-hover:w-24 transition-all duration-300"></div>
+<span class="uppercase tracking-widest font-bold text-xs">Read Archive Documents</span>
+</div>
+</div>
+</div>
+<div class="order-1 lg:order-2 space-y-12">
+<img alt="Vintage classroom" class="w-full h-[600px] object-cover" data-alt="A vintage black and white photograph of an old classroom with wooden desks, chalkboards, and students in traditional uniforms" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBvavsaFNNPiCSIiciHYJ4_wZTH3JPhIz46BgF1J-KMN5FuxO7n6GVTUOEtjKY_lP-LbaUeTngaD0fK2Ao3_2DNdm_u1i-19JfXDsTisek_ndsrkP6g1xnEBLWR4KJZ0-zqXgkJfeBsrxYXiMR8Taz-pa6pnFn5tJeroeNEZTSBQg1eSX08Z1dA16xhubtliqKlBCJPlB4kcKdxKaC8-JtZN0MbnUavjp78AHw8kDs4zE0VmLhaCt6iXEEIcwpdRe3ofqX6GJWrLw"/>
+<div class="flex items-start space-x-6 border-l-4 border-primary pl-8">
+<span class="font-headline text-6xl text-primary-fixed-dim font-black">1967</span>
+<p class="text-sm uppercase tracking-wider font-semibold pt-4">The Year the vision took physical form as a community-driven initiative.</p>
+</div>
+</div>
+</section>
+<!-- Milestones: Data Grid -->
+<section class="mb-32 bg-primary-container p-20 text-white overflow-hidden relative">
+<div class="absolute top-0 right-0 w-1/3 h-full bg-white/5 skew-x-12 translate-x-20"></div>
+<h2 class="font-headline text-5xl font-bold mb-16 relative z-10">Institutional Milestones</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0 border border-white/10 relative z-10">
+<div class="p-12 border-r border-b border-white/10 hover:bg-white/5 transition-colors">
+<span class="font-headline text-3xl font-bold mb-4 block">1989</span>
+<h3 class="label-md font-bold text-on-primary-container mb-4">A-Level Status</h3>
+<p class="text-on-primary-container/80 text-sm leading-relaxed">Attainment of Advanced Level Status, broadening the scope of academic excellence and university preparation for our senior scholars.</p>
+</div>
+<div class="p-12 border-r border-b border-white/10 hover:bg-white/5 transition-colors">
+<span class="font-headline text-3xl font-bold mb-4 block">1993</span>
+<h3 class="label-md font-bold text-on-primary-container mb-4">The Great Transition</h3>
+<p class="text-on-primary-container/80 text-sm leading-relaxed">Official transition into a Boys-Only institution, tailoring our pedagogy and mentorship specifically to the development of young men.</p>
+</div>
+<div class="p-12 border-b border-white/10 hover:bg-white/5 transition-colors">
+<span class="font-headline text-3xl font-bold mb-4 block">2024</span>
+<h3 class="label-md font-bold text-on-primary-container mb-4">Strategic Expansion</h3>
+<p class="text-on-primary-container/80 text-sm leading-relaxed">Launch of the Master Campus Plan, integrating sustainable energy and advanced digital infrastructure into the heritage architecture.</p>
+</div>
+</div>
+</section>
+<!-- Infrastructure: The Estate -->
+<section class="mb-32">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div>
+<span class="label-md uppercase tracking-widest text-primary font-bold mb-4 block">The Estate</span>
+<h2 class="font-headline text-5xl font-bold">Physical Architecture</h2>
+</div>
+<p class="text-secondary max-w-md text-right hidden md:block">Our facilities are more than structures; they are environments designed to inspire discipline, focus, and camaraderie.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+<!-- Large Item -->
+<div class="md:col-span-2 md:row-span-2 relative group overflow-hidden">
+<img alt="Modern Admin Block" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Architecture shot of a modern administration building with sleek glass windows and sharp concrete lines under a clear sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8W4VanteavZtryrNIcguiXQ_TLir_RVD4HD89NxEVCknuWDDDPs6O3YkhQF9hifaXeEQ4T8UXxayERpAAmMp_e_tHONmm0s51GULBDO_3JC9w19TMQuLTUHPaWTKyF8YOKi_O23Nz-2MV9eEgmw7pjHD-_CpQZYRX0YQYmxJR53hX8newAanp0Z4nxOUCncvsrL1Y6idMqgLhS4kGno9YFvXX3E1Kce6hExhbaElDnedgHijqYXk2UgbprVHxevEtw50lLCrC4fE"/>
+<div class="absolute bottom-0 left-0 p-8 bg-gradient-to-t from-primary/90 to-transparent w-full text-white">
+<h4 class="font-headline text-2xl mb-2">Modern Administration Block</h4>
+<p class="text-xs uppercase tracking-widest opacity-80">Completed 2018 • Operational Hub</p>
+</div>
+</div>
+<!-- Small Item -->
+<div class="bg-surface-container-low p-8 flex flex-col justify-between forest-bloom-shadow">
+<div>
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="bed">bed</span>
+<h4 class="font-headline text-xl mb-4">Nyayo Dormitory</h4>
+<p class="text-sm text-secondary">A landmark residential facility fostering brotherhood and shared discipline among boarding students.</p>
+</div>
+</div>
+<!-- Small Item -->
+<div class="bg-surface-container-low p-8 flex flex-col justify-between forest-bloom-shadow">
+<div>
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="groups">groups</span>
+<h4 class="font-headline text-xl mb-4">Multipurpose Hall</h4>
+<p class="text-sm text-secondary">Currently under construction, designed as a modern forum for assembly, arts, and cultural exchange.</p>
+</div>
+</div>
+<!-- Small Item 2-wide -->
+<div class="md:col-span-2 h-64 relative group overflow-hidden">
+<img alt="Campus Grounds" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Lush campus walkway with students walking between modern brick buildings shaded by tall acacia trees" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPbbuFA6GkHMndimOLCE6WGWAI8X-VRhi5zOn58_PtaRbgu-SkDQfdbu5ffl8GDW61MZLYWFVuHm4GduN_2VWAKZ9df-Ymk_SwEqZB3RxHGfHIY0YHj-sedONmWejjHKioHSlBfDIeBoD5oVnD69PqTJirgSHORSBxl0PrActF05b0peGobbFGnqgPUR3jikJxFeQ9nwEddwx2meJYdeGUK2sicp5rK3CYWzo3OZQikuwpDsDIo_I9Js1kQAk6WSM63VjJzXh7CHg"/>
+<div class="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition-colors duration-500"></div>
+</div>
+</div>
+</section>
+<!-- Quote Section -->
+<section class="max-w-4xl mx-auto text-center mb-32">
+<span class="material-symbols-outlined text-primary-fixed-dim text-6xl mb-8" data-icon="format_quote">format_quote</span>
+<blockquote class="font-headline text-3xl italic text-on-surface leading-relaxed mb-8">
+                "Our history is not just a collection of dates, but a living testament to the resilience of our students and the unwavering commitment of our faculty to academic excellence."
+            </blockquote>
+<cite class="label-md font-bold text-primary not-italic tracking-widest">— OFFICE OF THE PRINCIPAL</cite>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-stone-100 dark:bg-stone-900 w-full border-t border-stone-200 dark:border-stone-800">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-12 py-16 max-w-screen-2xl mx-auto">
+<div>
+<div class="font-serif font-black uppercase text-emerald-950 dark:text-emerald-200 mb-6 text-xl">
+                    Mundika High
+                </div>
+<p class="font-serif text-sm tracking-wide text-stone-700 dark:text-stone-300 leading-relaxed">
+                    Nurturing tomorrow's leaders through discipline, hard work, and spiritual growth in the heart of Busia.
+                </p>
+</div>
+<div class="grid grid-cols-1 gap-4">
+<h4 class="font-serif font-bold text-emerald-900 dark:text-emerald-400 uppercase text-xs tracking-widest">Navigation</h4>
+<a class="text-stone-500 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 underline underline-offset-4 transition-colors duration-200" href="#">School Portal</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 underline underline-offset-4 transition-colors duration-200" href="#">Staff Mail</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 underline underline-offset-4 transition-colors duration-200" href="#">Alumni Network</a>
+</div>
+<div class="flex flex-col justify-between">
+<div class="space-y-4">
+<h4 class="font-serif font-bold text-emerald-900 dark:text-emerald-400 uppercase text-xs tracking-widest">Contact</h4>
+<p class="font-serif text-sm text-stone-700 dark:text-stone-300">P.O. Box 450, Busia, Kenya</p>
+<p class="font-serif text-sm text-stone-700 dark:text-stone-300">Email: info@stmarysmundika.ac.ke</p>
+</div>
+<div class="mt-8 pt-8 border-t border-stone-200 dark:border-stone-800">
+<p class="font-serif text-xs tracking-wide text-stone-500 dark:text-stone-400">
+                        © 2024 St. Mary's Mundika High School. All Rights Reserved.
+                    </p>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

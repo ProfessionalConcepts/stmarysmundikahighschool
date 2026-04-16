@@ -1,329 +1,111 @@
 <!DOCTYPE html>
-
-<html class="light" lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Administration &amp; Leadership | St. Mary's Mundika High School</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Administration | St. Mary's Mundika High School</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="custom-styles.css">
+    <script id="tailwind-config">
       tailwind.config = {
         darkMode: "class",
         theme: {
           extend: {
             "colors": {
                 "primary-container": "#014421",
-                "secondary-fixed": "#e2e2e2",
-                "secondary-container": "#e2e2e2",
-                "tertiary": "#47101b",
-                "on-tertiary-fixed": "#3b0713",
-                "on-secondary-container": "#646464",
-                "error-container": "#ffdad6",
-                "tertiary-container": "#632630",
-                "tertiary-fixed-dim": "#ffb2ba",
-                "on-error": "#ffffff",
-                "surface-bright": "#f9f9f9",
-                "outline-variant": "#c0c9be",
-                "background": "#f9f9f9",
-                "on-primary": "#ffffff",
-                "surface-container-highest": "#e2e2e2",
-                "on-tertiary-fixed-variant": "#73323c",
-                "on-tertiary": "#ffffff",
                 "primary": "#002c13",
-                "on-surface-variant": "#404941",
-                "on-secondary-fixed-variant": "#474747",
-                "surface-variant": "#e2e2e2",
-                "secondary-fixed-dim": "#c6c6c6",
-                "on-background": "#1b1b1b",
-                "error": "#ba1a1a",
-                "outline": "#717970",
-                "secondary": "#5e5e5e",
-                "on-surface": "#1b1b1b",
-                "surface-container-low": "#f3f3f3",
-                "surface-container": "#eeeeee",
-                "on-primary-fixed": "#00210d",
-                "inverse-primary": "#97d5a5",
-                "primary-fixed": "#b2f1bf",
-                "surface": "#f9f9f9",
-                "surface-container-lowest": "#ffffff",
-                "on-primary-fixed-variant": "#14512d",
-                "surface-tint": "#306a43",
-                "on-tertiary-container": "#e18d97",
-                "primary-fixed-dim": "#97d5a5",
-                "on-secondary": "#ffffff",
-                "tertiary-fixed": "#ffd9dc",
-                "surface-container-high": "#e8e8e8",
-                "surface-dim": "#dadada",
-                "on-error-container": "#93000a",
-                "inverse-on-surface": "#f1f1f1",
-                "inverse-surface": "#303030",
-                "on-secondary-fixed": "#1b1b1b",
-                "on-primary-container": "#76b284"
-            },
-            "borderRadius": {
-                "DEFAULT": "0.125rem",
-                "lg": "0.25rem",
-                "xl": "0.5rem",
-                "full": "0.75rem"
-            },
-            "fontFamily": {
-                "headline": ["Noto Serif"],
-                "body": ["Inter"],
-                "label": ["Inter"]
+                "on-primary": "#ffffff"
             }
           },
         },
       }
     </script>
-<style>
-      .material-symbols-outlined {
-        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-      }
-      .academic-gradient {
-        background: linear-gradient(135deg, #002c13 0%, #014421 100%);
-      }
-      .forest-bloom-shadow {
-        box-shadow: 0 20px 40px rgba(0, 44, 19, 0.06);
-      }
-    </style>
 </head>
-<body class="bg-surface font-body text-on-surface">
-<!-- TopAppBar -->
-<header class="bg-stone-50/80 backdrop-blur-xl dark:bg-stone-950/80 docked full-width top-0 sticky z-50">
+<body class="bg-stone-50 font-body text-on-surface">
+<header class="bg-stone-50/80 backdrop-blur-xl docked full-width top-0 sticky z-50">
 <div class="flex justify-between items-center w-full px-12 py-6 max-w-screen-2xl mx-auto">
 <div class="flex items-center gap-4">
 <img src="logo/logo.png" alt="St. Mary's Mundika Logo" class="h-14 w-auto">
-<span class="text-2xl font-bold font-serif text-emerald-900 dark:text-emerald-400">St. Mary's Mundika High School</span>
+<span class="text-2xl font-bold font-serif text-emerald-900">St. Mary's Mundika High School</span>
 </div>
 <nav class="hidden md:flex items-center space-x-8">
-<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 transition-all duration-300 cursor-pointer active:scale-95" href="index.html">Home</a>
-<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 transition-all duration-300 cursor-pointer active:scale-95" href="about.html">About Us</a>
-<a class="text-emerald-900 dark:text-emerald-400 font-bold border-b-2 border-emerald-900 dark:border-emerald-400 pb-1 cursor-pointer active:scale-95" href="administration.html">Administration</a>
-<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 transition-all duration-300 cursor-pointer active:scale-95" href="academics.html">Academics</a>
-<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 transition-all duration-300 cursor-pointer active:scale-95" href="student_life.html">Student Life</a>
-<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 transition-all duration-300 cursor-pointer active:scale-95" href="contact.html">Contact</a>
+<a class="text-stone-600 hover:text-emerald-800 transition-all cursor-pointer" href="index.html">Home</a>
+<a class="text-stone-600 hover:text-emerald-800 transition-all cursor-pointer" href="about.html">About Us</a>
+<a class="text-emerald-900 font-bold border-b-2 border-emerald-900 pb-1" href="administration.html">Administration</a>
+<a class="text-stone-600 hover:text-emerald-800 transition-all cursor-pointer" href="academics.html">Academics</a>
+<a class="text-stone-600 hover:text-emerald-800 transition-all cursor-pointer" href="student_life.html">Student Life</a>
+<a class="text-stone-600 hover:text-emerald-800 transition-all cursor-pointer" href="contact.html">Contact</a>
 </nav>
-<div class="flex items-center space-x-6">
-<span class="text-emerald-900 font-serif italic text-sm hidden lg:block">Sacrifice to succeed</span>
-<span class="material-symbols-outlined cursor-pointer text-primary">search</span>
 </div>
-</div>
-<div class="bg-stone-100 dark:bg-stone-900 h-[1px]"></div>
 </header>
+
 <main class="max-w-screen-2xl mx-auto px-12 py-20 space-y-32">
-<!-- Hero Section: Institutional Governance -->
-<section class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
-<div class="lg:col-span-7 space-y-8">
-<span class="label-md font-label uppercase tracking-widest text-primary font-bold">Governance &amp; Leadership</span>
-<h1 class="font-headline text-7xl font-bold tracking-tight text-on-surface leading-tight">Steering Excellence through <span class="text-primary italic">Visionary</span> Stewardship.</h1>
-<p class="text-body-lg text-secondary leading-relaxed max-w-2xl">At St. Mary's Mundika High School, our leadership framework is designed to foster a culture of integrity, academic rigor, and sustainable growth, ensuring every student realizes their fullest potential.</p>
-</div>
-<div class="lg:col-span-5 relative">
-<div class="bg-surface-container-high absolute -inset-4 -z-10 rounded-lg"></div>
-<img alt="School Grounds" class="w-full aspect-[4/5] object-cover rounded-md shadow-xl" data-alt="Stately colonial-style brick school building with manicured green lawns and tall trees under a clear blue morning sky" src="images/photo6.jpg"/>
-</div>
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center reveal">
+    <div class="lg:col-span-7 space-y-8">
+        <span class="label-md uppercase tracking-widest text-primary font-bold">Governance & Leadership</span>
+        <h1 class="font-headline text-7xl font-bold tracking-tight text-on-surface leading-tight">Steering Excellence through <span class="text-primary italic">Visionary</span> Stewardship.</h1>
+        <p class="text-body-lg text-secondary leading-relaxed max-w-2xl">Our leadership framework is designed to foster a culture of integrity, academic rigor, and sustainable growth.</p>
+    </div>
+    <div class="lg:col-span-5 relative">
+        <div class="bg-stone-200 absolute -inset-4 -z-10 rounded-lg"></div>
+        <img src="images/photo6.jpg" alt="School Grounds" class="w-full aspect-[4/5] object-cover rounded-md shadow-xl"/>
+    </div>
 </section>
-<!-- Leadership Messages (Editorial Offset Layout) -->
+
 <section class="space-y-48">
-<!-- BOM Chairperson Message -->
-<div class="relative grid grid-cols-1 lg:grid-cols-12 gap-0 items-center">
-<div class="lg:col-span-5 z-10 lg:translate-x-12">
-<img alt="Lilly Okello" class="w-full aspect-square object-cover rounded-lg forest-bloom-shadow" data-alt="Professional portrait of an African woman leader in a dark green blazer standing against a blurred library background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACG9ACnQoLTtOZ5l7NQnjPtLFL_CT98G7bHZB5ofk2K8kojNvufvUxGv_2NK0AVrKPTk8wqwmznyWWEQ0uUivazjt1m6xtgBFZXEdtqJezl391_AV7CXsvRYE4UTqvUTyn9y2ar1lXUs6Y257JPGTbBXMvOgjS8-B20SX2C9o0R8Z8XdBB1vZXWPFq_YtnJA3BK99UZ3et5MoTHcjgkEzhmil0U1hJ0TWaHmyb4U-S5Iq291MdwZcXR_SOb9292IkFS1Vq_kHS3SQ"/>
-</div>
-<div class="lg:col-span-7 bg-surface-container-lowest p-16 lg:pl-32 rounded-lg forest-bloom-shadow border-l-4 border-primary">
-<span class="text-primary font-bold label-md uppercase tracking-widest mb-6 block">BOM Chairperson</span>
-<h2 class="font-headline text-4xl font-bold mb-8 text-on-surface">Message from Lilly Okello</h2>
-<p class="font-serif italic text-2xl text-primary mb-8 leading-relaxed">"The Strategic Plan 2022-2026 is our roadmap to transforming Mundika into a global hub for academic and moral excellence."</p>
-<div class="space-y-6 text-on-surface-variant leading-relaxed">
-<p>Our commitment through the Strategic Plan 2022-2026 focuses on modernizing our infrastructure and enhancing the quality of pedagogy. We aim to create an environment where technology and tradition meet to provide a holistic education.</p>
-<p>As we navigate this transformative period, the Board of Management remains steadfast in ensuring that every resource is directed towards the betterment of our students' future.</p>
-</div>
-</div>
-</div>
-<!-- Principal Message -->
-<div class="relative grid grid-cols-1 lg:grid-cols-12 gap-0 items-center">
-<div class="lg:col-span-7 lg:order-1 order-2 bg-surface-container-low p-16 lg:pr-32 rounded-lg forest-bloom-shadow border-r-4 border-primary text-right">
-<span class="text-primary font-bold label-md uppercase tracking-widest mb-6 block">The Principal</span>
-<h2 class="font-headline text-4xl font-bold mb-8 text-on-surface">Mr. Benard W. Nyongesa</h2>
-<p class="font-serif italic text-2xl text-primary mb-8 leading-relaxed">"Sustainability is not just about resources; it’s about creating a legacy of excellence that endures for generations."</p>
-<div class="space-y-6 text-on-surface-variant leading-relaxed">
-<p>Sustainable resource use is the cornerstone of our current administrative agenda. By optimizing our facilities and fostering an eco-conscious culture, we are teaching our students the value of stewardship.</p>
-<p>Our focus remains on academic consistency and character formation, ensuring that St. Mary's Mundika remains a beacon of hope and a center for intellectual discovery in the region.</p>
-</div>
-</div>
-<div class="lg:col-span-5 lg:order-2 order-1 z-10 lg:-translate-x-12">
-<img alt="Mr. Benard W. Nyongesa" class="w-full aspect-square object-cover rounded-lg forest-bloom-shadow" data-alt="Professional portrait of a middle-aged African man in a formal suit and green tie, smiling warmly in a bright office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClOhA6Dv16SWtAPB7k783hYsbrbOSXLeEIzUqD3hoP4i7LdqT8dJqvVBLcPxT30uB1dTUzlYhIdP8GAIlAqVHE_FyITVJYnvF_OzEcTIbaV5_Wx5Sn5LKsGhiDVNFfbUSHylrurNny2TKV4XDIB8hTWV0ovCg_smoqKqoKJIfpufp49Ec-0H1x86ONU9xcsvQPOxYyvI9mSX8vISgHl9s5cJBgj0n6MxpSdzgn_KkIPEOLLos0S6h6e-VhOjO6lOZDofoNLQ8sc8M"/>
-</div>
-</div>
-</section>
-<!-- Staffing Stats: Bento Grid -->
-<section class="space-y-12">
-<div class="text-center space-y-4">
-<h2 class="font-headline text-5xl font-bold">The Human Capital</h2>
-<div class="h-1 w-24 bg-primary mx-auto"></div>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-<div class="bg-primary-container p-12 rounded-xl text-on-primary academic-gradient flex flex-col justify-between aspect-square">
-<span class="material-symbols-outlined text-5xl">school</span>
-<div>
-<div class="font-headline text-7xl font-bold mb-2">31</div>
-<div class="font-label uppercase tracking-widest text-on-primary-container font-bold">TSC Teachers</div>
-</div>
-</div>
-<div class="bg-surface-container-highest p-12 rounded-xl flex flex-col justify-between aspect-square">
-<span class="material-symbols-outlined text-5xl text-primary">groups</span>
-<div>
-<div class="font-headline text-7xl font-bold text-on-surface mb-2">6</div>
-<div class="font-label uppercase tracking-widest text-on-surface-variant font-bold">BOM Teachers</div>
-</div>
-</div>
-<div class="bg-surface-container p-12 rounded-xl flex flex-col justify-between aspect-square">
-<span class="material-symbols-outlined text-5xl text-primary">engineering</span>
-<div>
-<div class="font-headline text-7xl font-bold text-on-surface mb-2">19</div>
-<div class="font-label uppercase tracking-widest text-on-surface-variant font-bold">Support Staff</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Historical Leadership: Tables -->
-<section class="space-y-20">
-<div class="text-center max-w-3xl mx-auto space-y-6">
-<h2 class="font-headline text-5xl font-bold">Leadership Heritage</h2>
-<p class="text-secondary">Celebrating the men and women who laid the foundation of our prestigious institution through decades of service.</p>
-</div>
-<div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
-<!-- Principals Table -->
-<div class="space-y-6">
-<h3 class="font-headline text-2xl font-bold flex items-center gap-3">
-<span class="material-symbols-outlined text-primary">history_edu</span>
-                        Past Principals
-                    </h3>
-<div class="overflow-hidden rounded-lg">
-<table class="w-full text-left border-collapse">
-<thead>
-<tr class="bg-primary-fixed">
-<th class="px-6 py-4 text-on-primary-fixed font-bold label-md uppercase tracking-wider">Leadership</th>
-<th class="px-6 py-4 text-on-primary-fixed font-bold label-md uppercase tracking-wider">Name</th>
-</tr>
-</thead>
-<tbody class="bg-surface-container-lowest">
-<tr class="border-b border-surface-container">
-<td class="px-6 py-4 font-bold text-primary italic">Founding</td>
-<td class="px-6 py-4">Ibrahim Oduor</td>
-</tr>
-<tr class="border-b border-surface-container bg-surface-container-low">
-<td class="px-6 py-4 font-medium text-secondary">Successor</td>
-<td class="px-6 py-4">Previous Admin A</td>
-</tr>
-<tr>
-<td class="px-6 py-4 font-medium text-secondary">Successor</td>
-<td class="px-6 py-4">Previous Admin B</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-<!-- BOM Chairpersons Table -->
-<div class="space-y-6">
-<h3 class="font-headline text-2xl font-bold flex items-center gap-3">
-<span class="material-symbols-outlined text-primary">account_balance</span>
-                        BOM Chairpersons
-                    </h3>
-<div class="overflow-hidden rounded-lg">
-<table class="w-full text-left border-collapse">
-<thead>
-<tr class="bg-primary-fixed">
-<th class="px-6 py-4 text-on-primary-fixed font-bold label-md uppercase tracking-wider">Leadership</th>
-<th class="px-6 py-4 text-on-primary-fixed font-bold label-md uppercase tracking-wider">Name</th>
-</tr>
-</thead>
-<tbody class="bg-surface-container-lowest">
-<tr class="border-b border-surface-container">
-<td class="px-6 py-4 font-bold text-primary italic">Founding</td>
-<td class="px-6 py-4">Hon. Phillip Masinde</td>
-</tr>
-<tr class="border-b border-surface-container bg-surface-container-low">
-<td class="px-6 py-4 font-medium text-secondary">Successor</td>
-<td class="px-6 py-4">Former Chair X</td>
-</tr>
-<tr>
-<td class="px-6 py-4 font-medium text-secondary">Successor</td>
-<td class="px-6 py-4">Former Chair Y</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-<!-- PA Chairpersons Table -->
-<div class="space-y-6">
-<h3 class="font-headline text-2xl font-bold flex items-center gap-3">
-<span class="material-symbols-outlined text-primary">family_restroom</span>
-                        PA Chairpersons
-                    </h3>
-<div class="overflow-hidden rounded-lg">
-<table class="w-full text-left border-collapse">
-<thead>
-<tr class="bg-primary-fixed">
-<th class="px-6 py-4 text-on-primary-fixed font-bold label-md uppercase tracking-wider">Leadership</th>
-<th class="px-6 py-4 text-on-primary-fixed font-bold label-md uppercase tracking-wider">Name</th>
-</tr>
-</thead>
-<tbody class="bg-surface-container-lowest">
-<tr class="border-b border-surface-container">
-<td class="px-6 py-4 font-bold text-primary italic">Primary</td>
-<td class="px-6 py-4">Lawrence Adungos</td>
-</tr>
-<tr class="border-b border-surface-container bg-surface-container-low">
-<td class="px-6 py-4 font-medium text-secondary">Successor</td>
-<td class="px-6 py-4">Parent Rep A</td>
-</tr>
-<tr>
-<td class="px-6 py-4 font-medium text-secondary">Successor</td>
-<td class="px-6 py-4">Parent Rep B</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</div>
+    <!-- BOM Chairperson Message -->
+    <div class="relative grid grid-cols-1 lg:grid-cols-12 gap-0 items-center reveal">
+        <div class="lg:col-span-5 z-10 lg:translate-x-12">
+            <img src="images/photo.jpg" alt="Lilly Okello" class="w-full aspect-square object-cover rounded-lg shadow-xl"/>
+        </div>
+        <div class="lg:col-span-7 bg-white p-16 lg:pl-32 rounded-lg shadow-xl border-l-4 border-primary">
+            <span class="text-primary font-bold label-md uppercase tracking-widest mb-6 block">BOM Chairperson</span>
+            <h2 class="font-headline text-4xl font-bold mb-8 text-on-surface">Message from Lilly Okello</h2>
+            <p class="font-serif italic text-2xl text-primary mb-8 leading-relaxed">"The Strategic Plan 2022-2026 is our roadmap to transforming Mundika."</p>
+            <p class="text-stone-600">Our commitment focuses on modernizing our infrastructure and enhancing the quality of pedagogy.</p>
+        </div>
+    </div>
+
+    <!-- Principal Message -->
+    <div class="relative grid grid-cols-1 lg:grid-cols-12 gap-0 items-center reveal">
+        <div class="lg:col-span-7 lg:order-1 order-2 bg-stone-100 p-16 lg:pr-32 rounded-lg shadow-xl border-r-4 border-primary text-right">
+            <span class="text-primary font-bold label-md uppercase tracking-widest mb-6 block">The Principal</span>
+            <h2 class="font-headline text-4xl font-bold mb-8 text-on-surface">Mr. Benard W. Nyongesa</h2>
+            <p class="font-serif italic text-2xl text-primary mb-8 leading-relaxed">"Sustainability is not just about resources; it’s about legacy."</p>
+            <p class="text-stone-600">Sustainable resource use is the cornerstone of our current administrative agenda.</p>
+        </div>
+        <div class="lg:col-span-5 lg:order-2 order-1 z-10 lg:-translate-x-12">
+            <img src="images/photo4.jpg" alt="Mr. Benard W. Nyongesa" class="w-full aspect-square object-cover rounded-lg shadow-xl"/>
+        </div>
+    </div>
 </section>
 </main>
-<!-- Footer -->
-<footer class="w-full border-t border-stone-200 dark:border-stone-800 bg-stone-100 dark:bg-stone-900">
-<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-12 py-16 max-w-screen-2xl mx-auto">
-<div class="space-y-6">
-<div class="font-serif font-black uppercase text-emerald-950 dark:text-emerald-200 text-xl">St. Mary's Mundika</div>
-<p class="font-serif text-sm tracking-wide text-stone-700 dark:text-stone-300 leading-relaxed">Empowering young minds through faith, discipline, and academic excellence since our founding era.</p>
-</div>
-<div class="grid grid-cols-2 gap-8">
-<div class="space-y-4">
-<h4 class="font-bold text-primary text-sm uppercase tracking-widest">Resources</h4>
-<ul class="space-y-2 font-serif text-sm text-stone-500 dark:text-stone-400">
-<li><a class="hover:text-emerald-700 transition-colors" href="#">School Portal</a></li>
-<li><a class="hover:text-emerald-700 transition-colors" href="#">Staff Mail</a></li>
-<li><a class="hover:text-emerald-700 transition-colors" href="#">Alumni Network</a></li>
-</ul>
-</div>
-<div class="space-y-4">
-<h4 class="font-bold text-primary text-sm uppercase tracking-widest">Legal</h4>
-<ul class="space-y-2 font-serif text-sm text-stone-500 dark:text-stone-400">
-<li><a class="hover:text-emerald-700 transition-colors" href="#">Privacy Policy</a></li>
-<li><a class="hover:text-emerald-700 transition-colors" href="#">Terms of Service</a></li>
-</ul>
-</div>
-</div>
-<div class="space-y-6">
-<h4 class="font-bold text-primary text-sm uppercase tracking-widest">Connect</h4>
-<div class="flex space-x-4">
-<span class="material-symbols-outlined text-secondary cursor-pointer hover:text-primary transition-colors">mail</span>
-<span class="material-symbols-outlined text-secondary cursor-pointer hover:text-primary transition-colors">call</span>
-<span class="material-symbols-outlined text-secondary cursor-pointer hover:text-primary transition-colors">location_on</span>
-</div>
-<div class="text-xs text-stone-500 font-serif">© 2024 St. Mary's Mundika High School. All Rights Reserved.</div>
-</div>
-</div>
+
+<footer class="bg-stone-100 w-full border-t border-stone-200 py-16">
+    <div class="max-w-screen-2xl mx-auto px-12 text-center">
+        <img src="logo/logo.png" alt="Logo" class="h-12 w-auto mx-auto mb-6">
+        <p class="text-stone-500">© 2024 St. Mary's Mundika High School. All Rights Reserved.</p>
+    </div>
 </footer>
-</body></html>
+
+<script>
+    function reveal() {
+        var reveals = document.querySelectorAll(".reveal");
+        for (var i = 0; i < reveals.length; i++) {
+            var windowHeight = window.innerHeight;
+            var elementTop = reveals[i].getBoundingClientRect().top;
+            var elementVisible = 150;
+            if (elementTop < windowHeight - elementVisible) {
+                reveals[i].classList.add("active");
+            } else {
+                reveals[i].classList.remove("active");
+            }
+        }
+    }
+    window.addEventListener("scroll", reveal);
+    reveal();
+</script>
+</body>
+</html>

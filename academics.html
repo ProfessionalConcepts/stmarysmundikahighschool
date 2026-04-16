@@ -1,421 +1,140 @@
 <!DOCTYPE html>
-
-<html lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Academics | St. Mary's Mundika High School</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="custom-styles.css">
+    <script id="tailwind-config">
         tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    "colors": {
-                        "primary-container": "#014421",
-                        "secondary-fixed": "#e2e2e2",
-                        "secondary-container": "#e2e2e2",
-                        "tertiary": "#47101b",
-                        "on-tertiary-fixed": "#3b0713",
-                        "on-secondary-container": "#646464",
-                        "error-container": "#ffdad6",
-                        "tertiary-container": "#632630",
-                        "tertiary-fixed-dim": "#ffb2ba",
-                        "on-error": "#ffffff",
-                        "surface-bright": "#f9f9f9",
-                        "outline-variant": "#c0c9be",
-                        "background": "#f9f9f9",
-                        "on-primary": "#ffffff",
-                        "surface-container-highest": "#e2e2e2",
-                        "on-tertiary-fixed-variant": "#73323c",
-                        "on-tertiary": "#ffffff",
-                        "primary": "#002c13",
-                        "on-surface-variant": "#404941",
-                        "on-secondary-fixed-variant": "#474747",
-                        "surface-variant": "#e2e2e2",
-                        "secondary-fixed-dim": "#c6c6c6",
-                        "on-background": "#1b1b1b",
-                        "error": "#ba1a1a",
-                        "outline": "#717970",
-                        "secondary": "#5e5e5e",
-                        "on-surface": "#1b1b1b",
-                        "surface-container-low": "#f3f3f3",
-                        "surface-container": "#eeeeee",
-                        "on-primary-fixed": "#00210d",
-                        "inverse-primary": "#97d5a5",
-                        "primary-fixed": "#b2f1bf",
-                        "surface": "#f9f9f9",
-                        "surface-container-lowest": "#ffffff",
-                        "on-primary-fixed-variant": "#14512d",
-                        "surface-tint": "#306a43",
-                        "on-tertiary-container": "#e18d97",
-                        "primary-fixed-dim": "#97d5a5",
-                        "on-secondary": "#ffffff",
-                        "tertiary-fixed": "#ffd9dc",
-                        "surface-container-high": "#e8e8e8",
-                        "surface-dim": "#dadada",
-                        "on-error-container": "#93000a",
-                        "inverse-on-surface": "#f1f1f1",
-                        "inverse-surface": "#303030",
-                        "on-secondary-fixed": "#1b1b1b",
-                        "on-primary-container": "#76b284"
-                    },
-                    "borderRadius": {
-                        "DEFAULT": "0.125rem",
-                        "lg": "0.25rem",
-                        "xl": "0.5rem",
-                        "full": "0.75rem"
-                    },
-                    "fontFamily": {
-                        "headline": ["Noto Serif"],
-                        "body": ["Inter"],
-                        "label": ["Inter"]
-                    }
-                }
-            }
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-container": "#014421",
+                      "primary": "#002c13",
+                      "on-primary": "#ffffff"
+              }
+            },
+          },
         }
     </script>
-<style>
-        .material-symbols-outlined {
-            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-        }
-        .academic-gradient {
-            background: linear-gradient(135deg, #002c13 0%, #014421 100%);
-        }
-        .forest-bloom-shadow {
-            box-shadow: 0 20px 40px rgba(0, 44, 19, 0.06);
-        }
-    </style>
 </head>
-<body class="bg-surface font-body text-on-surface">
-<!-- TopAppBar -->
-<header class="bg-stone-50/80 backdrop-blur-xl dark:bg-stone-950/80 docked full-width top-0 sticky z-50">
+<body class="bg-stone-50 font-body text-on-surface">
+<header class="bg-stone-50/80 backdrop-blur-xl docked full-width top-0 sticky z-50">
 <div class="flex justify-between items-center w-full px-12 py-6 max-w-screen-2xl mx-auto">
 <div class="flex items-center gap-4">
 <img src="logo/logo.png" alt="St. Mary's Mundika Logo" class="h-14 w-auto">
-<span class="text-2xl font-bold font-serif text-emerald-900 dark:text-emerald-400">St. Mary's Mundika High School</span>
+<span class="text-2xl font-bold font-serif text-emerald-900">St. Mary's Mundika High School</span>
 </div>
-<nav class="hidden md:flex items-center space-x-8 font-serif tracking-tight leading-relaxed text-stone-900 dark:text-stone-100">
-<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer active:scale-95" href="index.html">Home</a>
-<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer active:scale-95" href="about.html">About Us</a>
-<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer active:scale-95" href="administration.html">Administration</a>
-<a class="text-emerald-900 dark:text-emerald-400 font-bold border-b-2 border-emerald-900 dark:border-emerald-400 pb-1 hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer active:scale-95" href="academics.html">Academics</a>
-<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer active:scale-95" href="student_life.html">Student Life</a>
-<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer active:scale-95" href="contact.html">Contact</a>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-stone-600 hover:text-emerald-800 transition-all cursor-pointer" href="index.html">Home</a>
+<a class="text-stone-600 hover:text-emerald-800 transition-all cursor-pointer" href="about.html">About Us</a>
+<a class="text-stone-600 hover:text-emerald-800 transition-all cursor-pointer" href="administration.html">Administration</a>
+<a class="text-emerald-900 font-bold border-b-2 border-emerald-900 pb-1" href="academics.html">Academics</a>
+<a class="text-stone-600 hover:text-emerald-800 transition-all cursor-pointer" href="student_life.html">Student Life</a>
+<a class="text-stone-600 hover:text-emerald-800 transition-all cursor-pointer" href="contact.html">Contact</a>
 </nav>
-<div class="flex items-center space-x-6">
-<span class="text-emerald-900 dark:text-emerald-400 font-serif italic text-sm">Sacrifice to succeed</span>
-<span class="material-symbols-outlined text-primary cursor-pointer">search</span>
 </div>
-</div>
-<div class="bg-stone-100 dark:bg-stone-900 h-[1px]"></div>
 </header>
+
 <main class="max-w-screen-2xl mx-auto">
-<!-- Hero Section: Editorial Layout -->
-<section class="px-12 py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-<div class="lg:col-span-7">
-<span class="text-label-md uppercase tracking-[0.05rem] text-primary font-bold mb-4 block">Academic Excellence</span>
-<h1 class="font-headline text-6xl lg:text-7xl tracking-tight text-on-surface leading-[1.1] mb-8">
-                    Cultivating Intellectual <span class="italic font-normal">Fortitude</span> and Legacy.
-                </h1>
-<p class="text-body-lg text-on-surface-variant leading-relaxed max-w-2xl text-lg">
-                    At St. Mary's Mundika, academic rigor is the foundation of our existence. We nurture students through a curriculum that balances traditional discipline with modern inquiry, preparing them for the global stage.
-                </p>
-</div>
-<div class="lg:col-span-5 relative">
-<div class="absolute -top-6 -left-6 w-full h-full bg-surface-container-high -z-10 rounded-lg"></div>
-<img alt="Academic Environment" class="w-full h-[500px] object-cover rounded-lg forest-bloom-shadow" data-alt="Modern library interior with high ceilings, tall bookshelves, and students studying quietly at long wooden tables with soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWuMt5aoCGtqwIt_WaXIfNF1kNMKrI1N9maBz04_NLxTDGG4koT0KMIU6d7g2Za-W7qGkDiHx1oRCiv_feykcCHP1zoiQvByBIsYpxEdyF_rHmNLn8IYzCmg_u45epuJTX_OM5hJ46HGT6HujaMCeS6r59nIfjkfhiiU2P7dU4sTbOQELbT6ZMcb3mTALFJ-YzCtnvTC5S-S5gwDCMB6ilXs-oW7kd7dd3RPoJiOpK9aJO9aMls0z0XkKmC9_4LZajVUbCfoKrakg"/>
-</div>
+<section class="px-12 py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal">
+    <div class="lg:col-span-7">
+        <span class="text-label-md uppercase tracking-[0.05rem] text-primary font-bold mb-4 block">Academic Excellence</span>
+        <h1 class="font-headline text-6xl lg:text-7xl tracking-tight text-on-surface leading-[1.1] mb-8">
+            Cultivating Intellectual <span class="italic font-normal">Fortitude</span> and Legacy.
+        </h1>
+        <p class="text-body-lg text-on-surface-variant leading-relaxed max-w-2xl text-lg">
+            At St. Mary's Mundika, academic rigor is the foundation of our existence. We nurture students through a curriculum that balances traditional discipline with modern inquiry.
+        </p>
+    </div>
+    <div class="lg:col-span-5 relative">
+        <div class="absolute -top-6 -left-6 w-full h-full bg-stone-200 -z-10 rounded-lg"></div>
+        <img src="images/photo2.jpg" alt="Academic Environment" class="w-full h-[500px] object-cover rounded-lg shadow-xl"/>
+    </div>
 </section>
-<!-- KCSE Performance: Data Section -->
-<section class="bg-surface-container-low px-12 py-24">
-<div class="mb-16 text-center">
-<h2 class="font-headline text-4xl text-primary mb-4">The Ascent of Merit</h2>
-<p class="font-body text-secondary max-w-xl mx-auto">Tracking our steady growth in the Kenya Certificate of Secondary Education (KCSE) results over the last six years.</p>
-</div>
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
-<!-- Trend Card -->
-<div class="lg:col-span-8 bg-surface-container-lowest rounded-xl p-12 forest-bloom-shadow">
-<div class="flex justify-between items-end h-64 gap-4">
-<div class="flex-1 flex flex-col items-center gap-4">
-<div class="w-full bg-primary-fixed-dim rounded-t-lg" style="height: 60%"></div>
-<span class="font-headline font-bold text-primary">4.09</span>
-<span class="font-label text-xs uppercase tracking-wider text-secondary">2016</span>
-</div>
-<div class="flex-1 flex flex-col items-center gap-4">
-<div class="w-full bg-primary-fixed-dim/80 rounded-t-lg" style="height: 65%"></div>
-<span class="font-headline font-bold text-primary">4.35</span>
-<span class="font-label text-xs uppercase tracking-wider text-secondary">2017</span>
-</div>
-<div class="flex-1 flex flex-col items-center gap-4">
-<div class="w-full bg-primary-fixed-dim/70 rounded-t-lg" style="height: 72%"></div>
-<span class="font-headline font-bold text-primary">4.82</span>
-<span class="font-label text-xs uppercase tracking-wider text-secondary">2018</span>
-</div>
-<div class="flex-1 flex flex-col items-center gap-4">
-<div class="w-full bg-primary-fixed-dim/60 rounded-t-lg" style="height: 78%"></div>
-<span class="font-headline font-bold text-primary">5.12</span>
-<span class="font-label text-xs uppercase tracking-wider text-secondary">2019</span>
-</div>
-<div class="flex-1 flex flex-col items-center gap-4">
-<div class="w-full bg-primary-fixed-dim/50 rounded-t-lg" style="height: 82%"></div>
-<span class="font-headline font-bold text-primary">5.28</span>
-<span class="font-label text-xs uppercase tracking-wider text-secondary">2020</span>
-</div>
-<div class="flex-1 flex flex-col items-center gap-4">
-<div class="w-full bg-primary-container rounded-t-lg" style="height: 90%"></div>
-<span class="font-headline font-bold text-primary-container">5.34</span>
-<span class="font-label text-xs uppercase tracking-wider text-secondary">2021</span>
-</div>
-</div>
-</div>
-<!-- Stats Summary -->
-<div class="lg:col-span-4 flex flex-col gap-6">
-<div class="bg-primary-container p-8 rounded-lg text-on-primary">
-<span class="material-symbols-outlined text-4xl mb-4" data-icon="trending_up">trending_up</span>
-<h3 class="font-headline text-2xl mb-2">Steady Growth</h3>
-<p class="text-sm opacity-80 leading-relaxed">Our mean score has seen a consistent 30.5% improvement since 2016, reflecting our commitment to academic elevation.</p>
-</div>
-<div class="bg-surface-container-highest p-8 rounded-lg border-l-4 border-primary">
-<span class="font-label text-xs uppercase text-primary font-bold block mb-2">Current Goal</span>
-<p class="font-headline text-xl text-on-surface">Targeting a 6.0 Mean Grade for the 2024 Cycle.</p>
-</div>
-</div>
-</div>
+
+<section class="bg-stone-100 px-12 py-24 reveal">
+    <div class="mb-16 text-center">
+        <h2 class="font-headline text-4xl text-primary mb-4">The Ascent of Merit</h2>
+        <p class="font-body text-secondary max-w-xl mx-auto">Tracking our steady growth in the KCSE results.</p>
+    </div>
+    <div class="max-w-4xl mx-auto bg-white p-12 rounded-xl shadow-lg">
+        <img src="images/High-School-Practicals-min.jpg" alt="Practicals" class="w-full h-96 object-cover rounded-lg mb-8"/>
+        <h3 class="text-2xl font-bold mb-4 text-primary">Practical Learning</h3>
+        <p class="text-secondary">We emphasize hands-on experience in our modern laboratories to ensure students grasp complex scientific concepts through observation and experimentation.</p>
+    </div>
 </section>
-<!-- HOD Directory: Academic Leadership -->
-<section class="px-12 py-24">
-<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
-<div class="max-w-2xl">
-<h2 class="font-headline text-4xl text-on-surface mb-4">Academic Leadership</h2>
-<p class="text-on-surface-variant leading-relaxed">The stewards of our curriculum. Each department is led by experienced educators dedicated to subject mastery and student success.</p>
-</div>
-<div class="flex gap-4">
-<button class="w-12 h-12 rounded-full border border-outline flex items-center justify-center hover:bg-surface-container-high transition-colors">
-<span class="material-symbols-outlined">chevron_left</span>
-</button>
-<button class="w-12 h-12 rounded-full border border-outline flex items-center justify-center hover:bg-surface-container-high transition-colors">
-<span class="material-symbols-outlined">chevron_right</span>
-</button>
-</div>
-</div>
-<!-- Departmental Bento Grid -->
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-<!-- Department 1 -->
-<div class="group bg-surface-container-lowest p-8 rounded-xl border border-transparent hover:border-outline-variant transition-all duration-300">
-<div class="flex justify-between items-start mb-12">
-<div class="w-16 h-16 academic-gradient rounded-lg flex items-center justify-center text-on-primary">
-<span class="material-symbols-outlined text-3xl" data-icon="functions">functions</span>
-</div>
-<span class="font-label text-[10px] uppercase tracking-widest bg-surface-container px-3 py-1 rounded-full text-secondary">Department</span>
-</div>
-<h3 class="font-headline text-2xl mb-2 group-hover:text-primary transition-colors">Mathematics</h3>
-<p class="text-on-surface-variant text-sm mb-8 leading-relaxed">Focusing on logical reasoning, analytical skills, and the mastery of quantitative frameworks.</p>
-<div class="flex items-center gap-4 p-4 bg-surface-container-low rounded-lg">
-<div class="w-12 h-12 bg-surface-container-high rounded-full overflow-hidden">
-<img alt="Naliali Hariet" class="w-full h-full object-cover" data-alt="portrait of a professional mature woman with short hair wearing a dark blazer in a bright office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBom-vTRlvM13BDMYa6RfFMIg3h1iVmB9Yu1Xx92ykYGfAkEJZu4QBrl8yjFZxAHNMoejaAdCOq9ZQ54Rcvx6xttzPR1JII2gFI6XzkKS8HD82hNcwzAab6mvYcv-WD2X4hKPA8q3O05PyWhInc9efwozTeIArSrSPgXoPjr8Mu6VO0olSZVnZLIgBSGB4ej7Wch4eHT1R1ah7fG8HTWdt1_9sMK-hPdnTS_UIbK_zn2zm-ntj5qR5lIJaQUB8qpKKI0iRgsIkvlZs"/>
-</div>
-<div>
-<span class="block font-bold text-sm text-primary">Naliali Hariet</span>
-<span class="text-xs text-secondary italic">Head of Department</span>
-</div>
-</div>
-</div>
-<!-- Department 2 -->
-<div class="group bg-surface-container-lowest p-8 rounded-xl border border-transparent hover:border-outline-variant transition-all duration-300">
-<div class="flex justify-between items-start mb-12">
-<div class="w-16 h-16 academic-gradient rounded-lg flex items-center justify-center text-on-primary">
-<span class="material-symbols-outlined text-3xl" data-icon="translate">translate</span>
-</div>
-<span class="font-label text-[10px] uppercase tracking-widest bg-surface-container px-3 py-1 rounded-full text-secondary">Department</span>
-</div>
-<h3 class="font-headline text-2xl mb-2 group-hover:text-primary transition-colors">Languages</h3>
-<p class="text-on-surface-variant text-sm mb-8 leading-relaxed">Nurturing eloquent communication, literary appreciation, and linguistic precision in English and Kiswahili.</p>
-<div class="flex items-center gap-4 p-4 bg-surface-container-low rounded-lg">
-<div class="w-12 h-12 bg-surface-container-high rounded-full overflow-hidden">
-<img alt="Daniel Pierre Omutogo" class="w-full h-full object-cover" data-alt="portrait of a dignified middle-aged man in a formal charcoal suit and tie, professional academic setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWT75TbBk2qCnKM4EEvqmExkei14YyNwQIegaR_fRvgFjSzv93XeI8weL0JodAaz7Nvf5Ccxsk1wgPo-pKfBM1XGmCUDkjPv6eF_0_Hbqkq1G5WmQAtNey6gqus8DdM1XiuGfwvdS7gzAIkJYQzauG7-o3uTJmqRam4bzhnIRPW0TAx2nakfLlClfvtzO1v3zvjbKcK8t88AfjUu6uv0LGsImxIdqKLFc8FdD4s2Y1EOnTSrT85sH6BhDsB_fJ6Aym2SpfkV1L030"/>
-</div>
-<div>
-<span class="block font-bold text-sm text-primary">Daniel Pierre Omutogo</span>
-<span class="text-xs text-secondary italic">Head of Department</span>
-</div>
-</div>
-</div>
-<!-- Department 3 -->
-<div class="group bg-surface-container-lowest p-8 rounded-xl border border-transparent hover:border-outline-variant transition-all duration-300">
-<div class="flex justify-between items-start mb-12">
-<div class="w-16 h-16 academic-gradient rounded-lg flex items-center justify-center text-on-primary">
-<span class="material-symbols-outlined text-3xl" data-icon="account_balance">account_balance</span>
-</div>
-<span class="font-label text-[10px] uppercase tracking-widest bg-surface-container px-3 py-1 rounded-full text-secondary">Department</span>
-</div>
-<h3 class="font-headline text-2xl mb-2 group-hover:text-primary transition-colors">Humanities</h3>
-<p class="text-on-surface-variant text-sm mb-8 leading-relaxed">Exploring history, geography, and religious studies to understand the human condition and social structures.</p>
-<div class="flex items-center gap-4 p-4 bg-surface-container-low rounded-lg">
-<div class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center">
-<span class="material-symbols-outlined text-secondary">person</span>
-</div>
-<div>
-<span class="block font-bold text-sm text-primary">Department Head</span>
-<span class="text-xs text-secondary italic">Senior Educator</span>
-</div>
-</div>
-</div>
-<!-- Department 4 -->
-<div class="group bg-surface-container-lowest p-8 rounded-xl border border-transparent hover:border-outline-variant transition-all duration-300">
-<div class="flex justify-between items-start mb-12">
-<div class="w-16 h-16 academic-gradient rounded-lg flex items-center justify-center text-on-primary">
-<span class="material-symbols-outlined text-3xl" data-icon="science">science</span>
-</div>
-<span class="font-label text-[10px] uppercase tracking-widest bg-surface-container px-3 py-1 rounded-full text-secondary">Department</span>
-</div>
-<h3 class="font-headline text-2xl mb-2 group-hover:text-primary transition-colors">Sciences</h3>
-<p class="text-on-surface-variant text-sm mb-8 leading-relaxed">Fostering discovery through Biology, Chemistry, and Physics with a heavy emphasis on laboratory practice.</p>
-<div class="flex items-center gap-4 p-4 bg-surface-container-low rounded-lg">
-<div class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center">
-<span class="material-symbols-outlined text-secondary">person</span>
-</div>
-<div>
-<span class="block font-bold text-sm text-primary">Department Head</span>
-<span class="text-xs text-secondary italic">Senior Educator</span>
-</div>
-</div>
-</div>
-<!-- Department 5 -->
-<div class="group bg-surface-container-lowest p-8 rounded-xl border border-transparent hover:border-outline-variant transition-all duration-300 lg:col-span-1">
-<div class="flex justify-between items-start mb-12">
-<div class="w-16 h-16 academic-gradient rounded-lg flex items-center justify-center text-on-primary">
-<span class="material-symbols-outlined text-3xl" data-icon="build">build</span>
-</div>
-<span class="font-label text-[10px] uppercase tracking-widest bg-surface-container px-3 py-1 rounded-full text-secondary">Department</span>
-</div>
-<h3 class="font-headline text-2xl mb-2 group-hover:text-primary transition-colors">Technical</h3>
-<p class="text-on-surface-variant text-sm mb-8 leading-relaxed">Bridging the gap between theory and practical application through Agriculture, Computer, and Business studies.</p>
-<div class="flex items-center gap-4 p-4 bg-surface-container-low rounded-lg">
-<div class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center">
-<span class="material-symbols-outlined text-secondary">person</span>
-</div>
-<div>
-<span class="block font-bold text-sm text-primary">Department Head</span>
-<span class="text-xs text-secondary italic">Senior Educator</span>
-</div>
-</div>
-</div>
-<!-- Call to Action Card -->
-<div class="bg-primary-container p-8 rounded-xl text-on-primary flex flex-col justify-center items-center text-center">
-<h3 class="font-headline text-2xl mb-4">Academic Resources</h3>
-<p class="text-sm opacity-80 mb-8 max-w-xs">Access student portals, past papers, and departmental syllabi for deeper engagement.</p>
-<button class="bg-primary-fixed text-on-primary-fixed px-8 py-3 rounded-full font-bold text-sm hover:bg-primary-fixed-dim transition-colors uppercase tracking-widest">Access Portal</button>
-</div>
-</div>
-</section>
-<!-- Academic Excellence Table -->
-<section class="px-12 py-24 bg-surface-container-low">
-<div class="bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant">
-<div class="p-8 bg-primary-fixed">
-<h3 class="font-headline text-2xl text-on-primary-fixed">Historical Performance Index</h3>
-</div>
-<div class="overflow-x-auto">
-<table class="w-full text-left border-collapse">
-<thead>
-<tr class="bg-surface-container-high">
-<th class="px-8 py-4 font-label text-xs uppercase text-primary font-black">Examination Year</th>
-<th class="px-8 py-4 font-label text-xs uppercase text-primary font-black">Mean Score (Index)</th>
-<th class="px-8 py-4 font-label text-xs uppercase text-primary font-black">Annual Growth</th>
-<th class="px-8 py-4 font-label text-xs uppercase text-primary font-black">Status</th>
-</tr>
-</thead>
-<tbody class="text-on-surface">
-<tr class="border-b border-surface-container-high hover:bg-surface">
-<td class="px-8 py-6 font-headline font-bold">2021</td>
-<td class="px-8 py-6 font-headline">5.34</td>
-<td class="px-8 py-6 text-emerald-700 font-bold">+1.1%</td>
-<td class="px-8 py-6"><span class="px-3 py-1 bg-primary-fixed-dim/30 text-primary-container rounded text-[10px] uppercase font-bold">Peak Performance</span></td>
-</tr>
-<tr class="bg-surface-container-low/50 border-b border-surface-container-high hover:bg-surface">
-<td class="px-8 py-6 font-headline font-bold">2020</td>
-<td class="px-8 py-6 font-headline">5.28</td>
-<td class="px-8 py-6 text-emerald-700 font-bold">+3.1%</td>
-<td class="px-8 py-6"><span class="px-3 py-1 bg-surface-container-highest text-secondary rounded text-[10px] uppercase font-bold">Progressive</span></td>
-</tr>
-<tr class="border-b border-surface-container-high hover:bg-surface">
-<td class="px-8 py-6 font-headline font-bold">2019</td>
-<td class="px-8 py-6 font-headline">5.12</td>
-<td class="px-8 py-6 text-emerald-700 font-bold">+6.2%</td>
-<td class="px-8 py-6"><span class="px-3 py-1 bg-surface-container-highest text-secondary rounded text-[10px] uppercase font-bold">Progressive</span></td>
-</tr>
-<tr class="bg-surface-container-low/50 border-b border-surface-container-high hover:bg-surface">
-<td class="px-8 py-6 font-headline font-bold">2018</td>
-<td class="px-8 py-6 font-headline">4.82</td>
-<td class="px-8 py-6 text-emerald-700 font-bold">+10.8%</td>
-<td class="px-8 py-6"><span class="px-3 py-1 bg-surface-container-highest text-secondary rounded text-[10px] uppercase font-bold">Rising</span></td>
-</tr>
-<tr class="border-b border-surface-container-high hover:bg-surface">
-<td class="px-8 py-6 font-headline font-bold">2017</td>
-<td class="px-8 py-6 font-headline">4.35</td>
-<td class="px-8 py-6 text-emerald-700 font-bold">+6.3%</td>
-<td class="px-8 py-6"><span class="px-3 py-1 bg-surface-container-highest text-secondary rounded text-[10px] uppercase font-bold">Rising</span></td>
-</tr>
-<tr class="bg-surface-container-low/50 hover:bg-surface">
-<td class="px-8 py-6 font-headline font-bold">2016</td>
-<td class="px-8 py-6 font-headline">4.09</td>
-<td class="px-8 py-6 text-secondary font-bold">Baseline</td>
-<td class="px-8 py-6"><span class="px-3 py-1 bg-surface-container-highest text-secondary rounded text-[10px] uppercase font-bold">Foundational</span></td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
+
+<section class="px-12 py-24 reveal">
+    <h2 class="font-headline text-4xl text-on-surface mb-12 text-center">Academic Leadership</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="bg-white p-8 rounded-xl shadow-md border border-stone-100 hover:shadow-xl transition-shadow">
+            <h3 class="font-headline text-2xl mb-4 text-primary">Mathematics</h3>
+            <p class="text-stone-600 mb-6">Focusing on logical reasoning and analytical skills.</p>
+            <div class="flex items-center gap-4">
+                <img src="images/photo.jpg" class="w-12 h-12 rounded-full object-cover" alt="HOD"/>
+                <div>
+                    <span class="block font-bold text-primary">Naliali Hariet</span>
+                    <span class="text-xs text-stone-500">Head of Department</span>
+                </div>
+            </div>
+        </div>
+        <div class="bg-white p-8 rounded-xl shadow-md border border-stone-100 hover:shadow-xl transition-shadow">
+            <h3 class="font-headline text-2xl mb-4 text-primary">Languages</h3>
+            <p class="text-stone-600 mb-6">Nurturing eloquent communication in English and Kiswahili.</p>
+            <div class="flex items-center gap-4">
+                <img src="images/photo4.jpg" class="w-12 h-12 rounded-full object-cover" alt="HOD"/>
+                <div>
+                    <span class="block font-bold text-primary">Daniel Pierre Omutogo</span>
+                    <span class="text-xs text-stone-500">Head of Department</span>
+                </div>
+            </div>
+        </div>
+        <div class="bg-white p-8 rounded-xl shadow-md border border-stone-100 hover:shadow-xl transition-shadow">
+            <h3 class="font-headline text-2xl mb-4 text-primary">Sciences</h3>
+            <p class="text-stone-600 mb-6">Fostering discovery through laboratory practice.</p>
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 bg-stone-200 rounded-full flex items-center justify-center">
+                    <span class="material-symbols-outlined">person</span>
+                </div>
+                <div>
+                    <span class="block font-bold text-primary">Department Head</span>
+                    <span class="text-xs text-stone-500">Senior Educator</span>
+                </div>
+            </div>
+        </div>
+    </div>
 </section>
 </main>
-<!-- Footer -->
-<footer class="w-full border-t border-stone-200 dark:border-stone-800 bg-stone-100 dark:bg-stone-900">
-<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-12 py-16 max-w-screen-2xl mx-auto">
-<div class="space-y-6">
-<div class="font-serif font-black uppercase text-emerald-950 dark:text-emerald-200 text-xl tracking-tighter">
-                    St. Mary's Mundika
-                </div>
-<p class="font-serif text-sm tracking-wide text-stone-700 dark:text-stone-300 leading-relaxed">
-                    Dedicated to academic excellence, spiritual growth, and the holistic development of tomorrow's leaders.
-                </p>
-<div class="flex gap-4">
-<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform">social_leaderboard</span>
-<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform">alternate_email</span>
-</div>
-</div>
-<div class="space-y-4">
-<h4 class="font-headline font-bold text-primary mb-6">Quick Navigation</h4>
-<nav class="flex flex-col space-y-3 font-serif text-sm tracking-wide text-stone-700 dark:text-stone-300">
-<a class="text-stone-500 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 underline underline-offset-4 transition-colors duration-200" href="#">Contact Us</a>
-<a class="text-stone-500 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 underline underline-offset-4 transition-colors duration-200" href="#">School Portal</a>
-<a class="text-stone-500 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 underline underline-offset-4 transition-colors duration-200" href="#">Staff Mail</a>
-<a class="text-stone-500 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 underline underline-offset-4 transition-colors duration-200" href="#">Privacy Policy</a>
-<a class="text-stone-500 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 underline underline-offset-4 transition-colors duration-200" href="#">Alumni Network</a>
-</nav>
-</div>
-<div class="space-y-4">
-<h4 class="font-headline font-bold text-primary mb-6">Contact Details</h4>
-<div class="font-serif text-sm tracking-wide text-stone-700 dark:text-stone-300 space-y-4">
-<div class="flex items-center gap-3">
-<span class="material-symbols-outlined text-primary text-lg">location_on</span>
-<span>Mundika, Busia - Kenya</span>
-</div>
-<div class="flex items-center gap-3">
-<span class="material-symbols-outlined text-primary text-lg">call</span>
-<span>+254 (0) 55 220 23</span>
-</div>
-<div class="flex items-center gap-3">
-<span class="material-symbols-outlined text-primary text-lg">mail</span>
-<span>info@stmarysmundika.ac.ke</span>
-</div>
-</div>
-</div>
-</div>
-<div class="max-w-screen-2xl mx-auto px-12 py-8 border-t border-stone-200 dark:border-stone-800">
-<p class="font-serif text-sm tracking-wide text-stone-700 dark:text-stone-300">
-                © 2024 St. Mary's Mundika High School. All Rights Reserved.
-            </p>
-</div>
+
+<footer class="bg-stone-100 w-full border-t border-stone-200 py-16">
+    <div class="max-w-7xl mx-auto px-12 text-center">
+        <img src="logo/logo.png" alt="Logo" class="h-12 w-auto mx-auto mb-6">
+        <p class="text-stone-500">© 2024 St. Mary's Mundika High School. All Rights Reserved.</p>
+    </div>
 </footer>
-</body></html>
+
+<script>
+    function reveal() {
+        var reveals = document.querySelectorAll(".reveal");
+        for (var i = 0; i < reveals.length; i++) {
+            var windowHeight = window.innerHeight;
+            var elementTop = reveals[i].getBoundingClientRect().top;
+            var elementVisible = 150;
+            if (elementTop < windowHeight - elementVisible) {
+                reveals[i].classList.add("active");
+            } else {
+                reveals[i].classList.remove("active");
+            }
+        }
+    }
+    window.addEventListener("scroll", reveal);
+    reveal();
+</script>
+</body>
+</html>

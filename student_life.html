@@ -1,329 +1,138 @@
 <!DOCTYPE html>
-
-<html class="light" lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Serif:wght@400;700;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<script id="tailwind-config">
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            "colors": {
-                    "primary-container": "#014421",
-                    "secondary-fixed": "#e2e2e2",
-                    "secondary-container": "#e2e2e2",
-                    "tertiary": "#47101b",
-                    "on-tertiary-fixed": "#3b0713",
-                    "on-secondary-container": "#646464",
-                    "error-container": "#ffdad6",
-                    "tertiary-container": "#632630",
-                    "tertiary-fixed-dim": "#ffb2ba",
-                    "on-error": "#ffffff",
-                    "surface-bright": "#f9f9f9",
-                    "outline-variant": "#c0c9be",
-                    "background": "#f9f9f9",
-                    "on-primary": "#ffffff",
-                    "surface-container-highest": "#e2e2e2",
-                    "on-tertiary-fixed-variant": "#73323c",
-                    "on-tertiary": "#ffffff",
-                    "primary": "#002c13",
-                    "on-surface-variant": "#404941",
-                    "on-secondary-fixed-variant": "#474747",
-                    "surface-variant": "#e2e2e2",
-                    "secondary-fixed-dim": "#c6c6c6",
-                    "on-background": "#1b1b1b",
-                    "error": "#ba1a1a",
-                    "outline": "#717970",
-                    "secondary": "#5e5e5e",
-                    "on-surface": "#1b1b1b",
-                    "surface-container-low": "#f3f3f3",
-                    "surface-container": "#eeeeee",
-                    "on-primary-fixed": "#00210d",
-                    "inverse-primary": "#97d5a5",
-                    "primary-fixed": "#b2f1bf",
-                    "surface": "#f9f9f9",
-                    "surface-container-lowest": "#ffffff",
-                    "on-primary-fixed-variant": "#14512d",
-                    "surface-tint": "#306a43",
-                    "on-tertiary-container": "#e18d97",
-                    "primary-fixed-dim": "#97d5a5",
-                    "on-secondary": "#ffffff",
-                    "tertiary-fixed": "#ffd9dc",
-                    "surface-container-high": "#e8e8e8",
-                    "surface-dim": "#dadada",
-                    "on-error-container": "#93000a",
-                    "inverse-on-surface": "#f1f1f1",
-                    "inverse-surface": "#303030",
-                    "on-secondary-fixed": "#1b1b1b",
-                    "on-primary-container": "#76b284"
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Student Life | St. Mary's Mundika High School</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif:wght@400;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="custom-styles.css">
+    <script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-container": "#014421",
+                      "primary": "#002c13",
+                      "on-primary": "#ffffff"
+              }
             },
-            "borderRadius": {
-                    "DEFAULT": "0.125rem",
-                    "lg": "0.25rem",
-                    "xl": "0.5rem",
-                    "full": "0.75rem"
-            },
-            "fontFamily": {
-                    "headline": ["Noto Serif"],
-                    "body": ["Inter"],
-                    "label": ["Inter"]
-            }
           },
-        },
-      }
+        }
     </script>
-<style>
-        .material-symbols-outlined {
-            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-        }
-        .academic-gradient {
-            background: linear-gradient(135deg, #002c13 0%, #014421 100%);
-        }
-        .forest-bloom-shadow {
-            box-shadow: 0 20px 40px rgba(0, 44, 19, 0.06);
-        }
-    </style>
 </head>
-<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
-<!-- TopAppBar Component -->
-<header class="bg-stone-50/80 backdrop-blur-xl dark:bg-stone-950/80 docked full-width top-0 sticky z-50">
+<body class="bg-stone-50 font-body text-on-surface">
+<header class="bg-stone-50/80 backdrop-blur-xl docked full-width top-0 sticky z-50">
 <div class="flex justify-between items-center w-full px-12 py-6 max-w-screen-2xl mx-auto">
-<div class="text-2xl font-bold font-serif text-emerald-900 dark:text-emerald-400">
-                St. Mary's Mundika High School
-            </div>
+<div class="flex items-center gap-4">
+<img src="logo/logo.png" alt="St. Mary's Mundika Logo" class="h-14 w-auto">
+<span class="text-2xl font-bold font-serif text-emerald-900">St. Mary's Mundika High School</span>
+</div>
 <nav class="hidden md:flex items-center space-x-8">
-<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer active:scale-95" href="index.html">Home</a>
-<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer active:scale-95" href="about.html">About Us</a>
-<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer active:scale-95" href="administration.html">Administration</a>
-<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer active:scale-95" href="academics.html">Academics</a>
-<a class="text-emerald-900 dark:text-emerald-400 font-bold border-b-2 border-emerald-900 dark:border-emerald-400 pb-1 hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer active:scale-95" href="student_life.html">Student Life</a>
-<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-emerald-800 dark:hover:text-emerald-300 transition-all duration-300 cursor-pointer active:scale-95" href="student_life.html#contact">Contact</a>
+<a class="text-stone-600 hover:text-emerald-800 transition-all cursor-pointer" href="index.html">Home</a>
+<a class="text-stone-600 hover:text-emerald-800 transition-all cursor-pointer" href="about.html">About Us</a>
+<a class="text-stone-600 hover:text-emerald-800 transition-all cursor-pointer" href="administration.html">Administration</a>
+<a class="text-stone-600 hover:text-emerald-800 transition-all cursor-pointer" href="academics.html">Academics</a>
+<a class="text-emerald-900 font-bold border-b-2 border-emerald-900 pb-1" href="student_life.html">Student Life</a>
+<a class="text-stone-600 hover:text-emerald-800 transition-all cursor-pointer" href="contact.html">Contact</a>
 </nav>
-<div class="flex items-center space-x-6">
-<div class="hidden lg:block text-emerald-900 dark:text-emerald-400 font-serif italic opacity-80">
-                    Sacrifice to succeed
-                </div>
-<div class="material-symbols-outlined text-primary cursor-pointer">search</div>
 </div>
-</div>
-<div class="bg-stone-100 dark:bg-stone-900 h-[1px]"></div>
 </header>
-<main>
-<!-- Hero Section -->
-<section class="relative h-[614px] flex items-center overflow-hidden">
-<div class="absolute inset-0 z-0">
-<img class="w-full h-full object-cover" data-alt="dynamic shot of high school students playing rugby on a lush green field with dramatic afternoon sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsRyS-JbV8xnxhn3iwUK8uUAa5NR9jfdVjf0CBPt1t4BYAySFs4F8rKW3aTOJO52Mn-mdfjDBNYP_tgV9J7h3z-Hza-eELCRseA2dBUOSShCkB2h2gXba7tr-jXI0kcPO4H2M5QTrziFe6Puk3Zcxg0O_jIFpnOPzFvUCx1HX8Cew27GkGghSVgAxf-XfZ2u_1M1hDtgQzChIK30jt4Wix_FgeMkK9QoiEq8nmURhkwiIcqUPIvtcQgFXR6ZbIFTnhfL8pjwrXnK8"/>
-<div class="absolute inset-0 bg-primary/40 mix-blend-multiply"></div>
-<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
-</div>
-<div class="container mx-auto px-12 relative z-10">
-<span class="inline-block px-3 py-1 mb-6 text-xs font-bold tracking-widest text-primary-fixed uppercase bg-primary/30 backdrop-blur-md rounded-full border border-primary-fixed/20">Campus Experience</span>
-<h1 class="text-6xl md:text-8xl font-headline font-black text-surface-container-lowest tracking-tight leading-[0.9] mb-6">
-                    Beyond the <br/>Classroom.
-                </h1>
-<p class="text-lg md:text-xl text-surface-container-low max-w-xl font-light leading-relaxed">
-                    Cultivating leadership, teamwork, and spiritual growth through a vibrant tapestry of extracurricular excellence.
+
+<main class="max-w-screen-2xl mx-auto">
+    <!-- Hero Section -->
+    <section class="relative h-[600px] flex items-center overflow-hidden parallax" style="background-image: url('images/photo6.jpg'); background-attachment: fixed; background-size: cover;">
+        <div class="absolute inset-0 bg-black/40"></div>
+        <div class="container mx-auto px-12 relative z-10 text-white">
+            <h1 class="text-6xl font-headline font-bold mb-6">Student Life</h1>
+            <p class="text-xl max-w-2xl">A holistic approach to education beyond the classroom, fostering talent and character.</p>
+        </div>
+    </section>
+
+    <!-- Sports Section -->
+    <section class="py-24 px-12 reveal">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="text-4xl font-headline font-bold mb-8 text-primary">Athletics & Sports</h2>
+                <p class="text-lg text-stone-600 leading-relaxed mb-8">
+                    We believe in the power of physical discipline. Our students excel in various sporting disciplines, from football to athletics, competing at regional levels.
                 </p>
-</div>
-</section>
-<!-- Sports & Clubs Bento Grid -->
-<section class="py-24 bg-surface">
-<div class="max-w-screen-2xl mx-auto px-12">
-<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
-<div class="max-w-2xl">
-<h2 class="text-4xl font-headline text-on-surface mb-4">The Extracurricular Estate</h2>
-<p class="text-on-surface-variant leading-relaxed">Discover where your passion meets purpose. Our diverse range of clubs and sports programs are designed to build character and foster lifelong skills.</p>
-</div>
-<div class="flex gap-4">
-<button class="px-6 py-3 bg-primary-container text-on-primary font-bold rounded-lg academic-gradient forest-bloom-shadow transition-transform active:scale-95">Join a Club</button>
-</div>
-</div>
-<!-- Bento Grid Layout -->
-<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-6 h-auto md:h-[900px]">
-<!-- Rugby -->
-<div class="md:col-span-2 md:row-span-1 bg-surface-container-lowest rounded-lg overflow-hidden group border border-transparent hover:border-primary-fixed/50 transition-all duration-500 forest-bloom-shadow">
-<div class="relative h-2/3 overflow-hidden">
-<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Rugby ball on a grass pitch with players in blurred motion in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaGfUdusQ5liNaI8S9myd6fFiF88bQPjk4UB-4QFdJ_JzeRwaH58ZDw54qiiZo8tMcF5VqWGULgS5L4odG_QX7_LVN3hTfslDZ-vKbL9RcUuapVsBHhZo0iE9Ur076ltuwyULO3nkVxbCymMpCat0fCVfuQecw4f0KypRKGI_qz_3RHu4dmz5I5F2rIQ23XOU2hXHfXCn-LV8mSFHgK7upj4EBAWb_biyX35nsT5_h1101azERJjpBVdZdRFAlD5DmxKXM_WjiTPQ"/>
-<div class="absolute top-4 left-4 bg-primary text-on-primary px-3 py-1 text-xs font-bold rounded">SPORTS</div>
-</div>
-<div class="p-8">
-<h3 class="text-2xl font-headline text-primary mb-2">Rugby</h3>
-<p class="text-on-surface-variant text-sm line-clamp-2">Our flagship sports program, building resilience and brotherhood on the pitch.</p>
-</div>
-</div>
-<!-- Journalism -->
-<div class="md:col-span-1 md:row-span-1 bg-surface-container-high rounded-lg p-8 flex flex-col justify-between border border-transparent hover:border-primary/20 transition-all duration-300">
-<div>
-<span class="material-symbols-outlined text-primary text-4xl mb-6">edit_note</span>
-<h3 class="text-xl font-headline text-on-surface mb-3">Journalism</h3>
-<p class="text-on-surface-variant text-sm">The voice of Mundika. Capturing stories that shape our school's legacy.</p>
-</div>
-<a class="text-primary font-bold text-sm uppercase tracking-wider hover:underline underline-offset-8" href="#">Read Editions</a>
-</div>
-<!-- Athletics -->
-<div class="md:col-span-1 md:row-span-1 bg-primary-container rounded-lg p-8 flex flex-col justify-center items-center text-center text-on-primary academic-gradient overflow-hidden relative">
-<div class="relative z-10">
-<span class="material-symbols-outlined text-5xl mb-4" style="font-variation-settings: 'FILL' 1;">directions_run</span>
-<h3 class="text-2xl font-headline mb-2">Athletics</h3>
-<p class="text-on-primary-container text-sm">Speed, endurance, and the pursuit of glory.</p>
-</div>
-<div class="absolute -bottom-8 -right-8 opacity-10">
-<span class="material-symbols-outlined text-9xl">sprint</span>
-</div>
-</div>
-<!-- Table Tennis -->
-<div class="md:col-span-1 md:row-span-1 bg-surface-container-low rounded-lg p-8 border border-outline-variant/30 hover:bg-surface-container-highest transition-colors">
-<span class="material-symbols-outlined text-primary text-3xl mb-4">sports_tennis</span>
-<h3 class="text-lg font-headline text-on-surface mb-2">Table Tennis</h3>
-<p class="text-on-surface-variant text-sm">Precision and focus in every volley. Our indoor champions' hub.</p>
-</div>
-<!-- Christian Union & YCS (Spiritual Life) -->
-<div class="md:col-span-2 md:row-span-1 bg-surface-container-lowest rounded-lg overflow-hidden flex flex-col md:flex-row forest-bloom-shadow">
-<div class="md:w-1/2 p-10 flex flex-col justify-center">
-<div class="flex gap-2 mb-4">
-<span class="px-2 py-1 bg-tertiary-fixed text-on-tertiary-fixed text-[10px] font-bold rounded">CU</span>
-<span class="px-2 py-1 bg-primary-fixed text-on-primary-fixed text-[10px] font-bold rounded">YCS</span>
-</div>
-<h3 class="text-3xl font-headline text-primary mb-4">Spiritual Growth</h3>
-<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Fostering faith and community through the Christian Union and Young Christian Students societies.</p>
-<button class="text-primary font-bold text-sm text-left group">
-                                Fellowship Schedule <span class="inline-block transition-transform group-hover:translate-x-2">→</span>
-</button>
-</div>
-<div class="md:w-1/2 relative h-64 md:h-auto">
-<img class="w-full h-full object-cover" data-alt="Interior of a serene school chapel with warm morning light filtering through high windows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLPKN2oTf3ceXnLYgfCZgHPBcyQifv57DBDFLBgNvwmROcaT8oNdHiVq6k2gvNYx9ns6weTEjbxMyxiSsNQF-QIz3JmG53dT34OL7B3rKn61hzPkKWficw9cgCXHK6nmDMKRrMSS85aJ_zSczxR4143WY_PKt97H6OnpSnyJ8WiAKrAKUd9Q_0RUAa6yPS9HcrUtzhmX4AQH15dNrJgC28DXK3HmB5e1w5kcyD1bA6SphAHjkRrVJ5lEtq8K1ZIbnKRkMEqgInYpY"/>
-</div>
-</div>
-<!-- Scouts -->
-<div class="md:col-span-1 md:row-span-1 bg-secondary-container rounded-lg p-8 flex flex-col items-center justify-center text-center group border border-transparent hover:bg-secondary-fixed transition-all">
-<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-4 transition-transform group-hover:scale-110">
-<span class="material-symbols-outlined text-primary text-3xl">explore</span>
-</div>
-<h3 class="text-xl font-headline text-primary mb-2">Scouts</h3>
-<p class="text-on-surface-variant text-xs uppercase tracking-widest font-bold">Be Prepared</p>
-</div>
-</div>
-</div>
-</section>
-<!-- Contact Section - The Editorial Layout -->
-<section class="py-24 bg-surface-container-low overflow-hidden relative">
-<div class="max-w-screen-2xl mx-auto px-12">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
-<!-- Text Side -->
-<div class="lg:col-span-5 relative z-10">
-<h2 class="text-5xl md:text-7xl font-headline font-black text-primary leading-tight mb-8">
-                            Reach Out to <br/><span class="text-primary-container/60 italic">Mundika</span>
-</h2>
-<div class="space-y-10">
-<div class="flex items-start gap-6">
-<div class="bg-primary-container w-12 h-12 flex items-center justify-center rounded-lg text-on-primary shrink-0">
-<span class="material-symbols-outlined">mail</span>
-</div>
-<div>
-<p class="text-xs font-bold uppercase tracking-widest text-on-surface-variant mb-1">Mailing Address</p>
-<p class="text-xl font-headline text-on-surface">P.O Box 38-50400 Busia</p>
-</div>
-</div>
-<div class="flex items-start gap-6">
-<div class="bg-primary-container w-12 h-12 flex items-center justify-center rounded-lg text-on-primary shrink-0">
-<span class="material-symbols-outlined">call</span>
-</div>
-<div>
-<p class="text-xs font-bold uppercase tracking-widest text-on-surface-variant mb-1">Inquiries</p>
-<p class="text-xl font-headline text-on-surface">0701949082 / 0711201107</p>
-</div>
-</div>
-<div class="flex items-start gap-6">
-<div class="bg-primary-container w-12 h-12 flex items-center justify-center rounded-lg text-on-primary shrink-0">
-<span class="material-symbols-outlined">alternate_email</span>
-</div>
-<div>
-<p class="text-xs font-bold uppercase tracking-widest text-on-surface-variant mb-1">Digital Mail</p>
-<p class="text-xl font-headline text-on-surface">mundikastmarysb5@gmail.com</p>
-</div>
-</div>
-</div>
-<div class="mt-12 p-8 bg-surface-container-lowest rounded-lg border border-outline-variant/40 forest-bloom-shadow">
-<h4 class="font-headline text-lg mb-4">Office Hours</h4>
-<div class="grid grid-cols-2 gap-4 text-sm">
-<p class="text-on-surface-variant">Mon - Fri</p>
-<p class="text-on-surface font-bold">8:00 AM - 5:00 PM</p>
-<p class="text-on-surface-variant">Sat</p>
-<p class="text-on-surface font-bold">9:00 AM - 1:00 PM</p>
-</div>
-</div>
-</div>
-<!-- Map/Visual Side - Editorial Offset -->
-<div class="lg:col-span-7 relative h-[600px] lg:h-[700px]">
-<div class="absolute inset-0 bg-primary-container rounded-lg -rotate-1 scale-105 opacity-5"></div>
-<div class="absolute inset-0 bg-surface-container-high rounded-lg shadow-2xl overflow-hidden border-8 border-surface-container-lowest">
-<div class="w-full h-full relative">
-<img class="w-full h-full object-cover grayscale opacity-80" data-alt="Top-down abstract architectural photograph of a modern school campus with geometric courtyard patterns" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAB-OLu_PJj-BelybzjOEg4Xlw6G7afu9bRhihFYNXFNtFVgaN-IaEBgK8ZbC_P38WaubTArgm2igvDRoWwfrNz1HOUlDQJbngpcxXd2HvxGAIOwBlemkF3WKUMBDMtmPxSHTWxGBH2oQAuTb1aEh1VOAqaKYCGy5tCsm9dHih3mnMF7C3LH_P1uyCXvJrEmYWNc40DmK9toPHlEJqQoVToG2TEi4ljsbIivhrVscaO0MPDf-MQF0Z3TfNB3K1D9mkUx7Pp8ZrLucY"/>
-<div class="absolute inset-0 bg-primary/20 mix-blend-color"></div>
-<!-- Floating Contact Card Over Map -->
-<div class="absolute bottom-12 left-12 right-12 bg-surface-container-lowest p-8 rounded-lg shadow-2xl border-l-8 border-primary-container">
-<div class="flex items-center justify-between">
-<div>
-<h3 class="text-2xl font-headline text-primary mb-1">Visit Our Campus</h3>
-<p class="text-on-surface-variant">Busia County, Western Kenya</p>
-</div>
-<div class="material-symbols-outlined text-4xl text-primary">location_on</div>
-</div>
-</div>
-</div>
-</div>
-<!-- Decorative Abstract Shapes -->
-<div class="absolute -top-12 -right-12 w-48 h-48 bg-primary-fixed rounded-full mix-blend-multiply filter blur-3xl opacity-30"></div>
-<div class="absolute top-1/2 -left-12 w-32 h-32 bg-tertiary-fixed rounded-full mix-blend-multiply filter blur-3xl opacity-20"></div>
-</div>
-</div>
-</div>
-</section>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <span class="material-symbols-outlined text-primary text-3xl mb-2">sports_soccer</span>
+                        <h3 class="font-bold">Football</h3>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <span class="material-symbols-outlined text-primary text-3xl mb-2">directions_run</span>
+                        <h3 class="font-bold">Athletics</h3>
+                    </div>
+                </div>
+            </div>
+            <img src="images/GGdnJthWMAA7RTN.jpg" alt="Sports" class="rounded-xl shadow-2xl h-[400px] object-cover"/>
+        </div>
+    </section>
+
+    <!-- Clubs Section -->
+    <section class="py-24 bg-stone-100 px-12 reveal">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-headline font-bold text-primary">Clubs & Societies</h2>
+            <p class="text-stone-600 mt-4">Nurturing creative minds and future leaders.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-primary">
+                <h3 class="text-xl font-bold mb-4">Drama Club</h3>
+                <p class="text-stone-600">Expressing creativity through performing arts and stage productions.</p>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-primary">
+                <h3 class="text-xl font-bold mb-4">Science Club</h3>
+                <p class="text-stone-600">Innovation and discovery through practical experiments and projects.</p>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-primary">
+                <h3 class="text-xl font-bold mb-4">Journalism</h3>
+                <p class="text-stone-600">Documenting school life and fostering communication skills.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Boarding Section -->
+    <section class="py-24 px-12 reveal">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <img src="images/photo3.jpg" alt="Boarding" class="rounded-xl shadow-2xl h-[400px] object-cover order-2 lg:order-1"/>
+            <div class="order-1 lg:order-2">
+                <h2 class="text-4xl font-headline font-bold mb-8 text-primary">Boarding Facilities</h2>
+                <p class="text-lg text-stone-600 leading-relaxed">
+                    Our dormitories provide a safe and disciplined environment for our students. Nyayo Dormitory and others are managed with a focus on brotherhood and shared responsibility.
+                </p>
+            </div>
+        </div>
+    </section>
 </main>
-<!-- Footer Component -->
-<footer class="w-full border-t border-stone-200 dark:border-stone-800 bg-stone-100 dark:bg-stone-900">
-<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-12 py-16 max-w-screen-2xl mx-auto">
-<!-- Brand Column -->
-<div class="space-y-6">
-<div class="font-serif font-black uppercase text-emerald-950 dark:text-emerald-200 text-xl">
-                    ST. MARY'S MUNDIKA
-                </div>
-<p class="font-serif text-sm tracking-wide text-stone-700 dark:text-stone-300 leading-relaxed max-w-xs">
-                    Leading the region in academic excellence and character development since our founding.
-                </p>
-<div class="flex gap-4">
-<span class="material-symbols-outlined text-emerald-900 dark:text-emerald-400 cursor-pointer">social_leaderboard</span>
-<span class="material-symbols-outlined text-emerald-900 dark:text-emerald-400 cursor-pointer">share</span>
-</div>
-</div>
-<!-- Links Column -->
-<div class="grid grid-cols-2 gap-8">
-<div class="flex flex-col space-y-4">
-<p class="font-bold text-xs uppercase tracking-[0.2em] text-on-surface-variant mb-2">Institution</p>
-<a class="font-serif text-sm tracking-wide text-stone-500 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 underline-offset-4 transition-colors duration-200" href="#">Contact Us</a>
-<a class="font-serif text-sm tracking-wide text-stone-500 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 underline-offset-4 transition-colors duration-200" href="#">School Portal</a>
-<a class="font-serif text-sm tracking-wide text-stone-500 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 underline-offset-4 transition-colors duration-200" href="#">Staff Mail</a>
-</div>
-<div class="flex flex-col space-y-4">
-<p class="font-bold text-xs uppercase tracking-[0.2em] text-on-surface-variant mb-2">Community</p>
-<a class="font-serif text-sm tracking-wide text-stone-500 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 underline-offset-4 transition-colors duration-200" href="#">Privacy Policy</a>
-<a class="font-serif text-sm tracking-wide text-stone-500 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 underline-offset-4 transition-colors duration-200" href="#">Alumni Network</a>
-</div>
-</div>
-<!-- Newsletter/Motto Column -->
-<div class="flex flex-col justify-between">
-<div class="bg-stone-200/50 dark:bg-stone-800/50 p-6 rounded-lg">
-<p class="text-xs font-bold uppercase tracking-widest mb-3">Institutional Creed</p>
-<p class="italic font-headline text-primary-container opacity-80">"Education is the most powerful weapon which you can use to change the world."</p>
-</div>
-<div class="mt-8 font-serif text-xs text-stone-500 dark:text-stone-400">
-                    © 2024 St. Mary's Mundika High School. All Rights Reserved.
-                </div>
-</div>
-</div>
+
+<footer class="bg-stone-100 w-full border-t border-stone-200 py-16">
+    <div class="max-w-7xl mx-auto px-12 text-center">
+        <img src="logo/logo.png" alt="Logo" class="h-12 w-auto mx-auto mb-6">
+        <p class="text-stone-500">© 2024 St. Mary's Mundika High School. All Rights Reserved.</p>
+    </div>
 </footer>
-</body></html>
+
+<script>
+    function reveal() {
+        var reveals = document.querySelectorAll(".reveal");
+        for (var i = 0; i < reveals.length; i++) {
+            var windowHeight = window.innerHeight;
+            var elementTop = reveals[i].getBoundingClientRect().top;
+            var elementVisible = 150;
+            if (elementTop < windowHeight - elementVisible) {
+                reveals[i].classList.add("active");
+            } else {
+                reveals[i].classList.remove("active");
+            }
+        }
+    }
+    window.addEventListener("scroll", reveal);
+    reveal();
+</script>
+</body>
+</html>
